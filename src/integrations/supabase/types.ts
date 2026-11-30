@@ -14,7 +14,57 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      lead_submissions: {
+        Row: {
+          consent_version: string | null
+          created_at: string
+          email: string | null
+          festival_greetings_consent_at: string | null
+          festival_greetings_opt_in: boolean
+          full_name: string
+          id: string
+          inquiry_type: string
+          monthly_updates_consent_at: string | null
+          monthly_updates_opt_in: boolean
+          phone: string
+          plot_size_sq_yards: number | null
+          preferred_visit_date: string | null
+          source: string
+        }
+        Insert: {
+          consent_version?: string | null
+          created_at?: string
+          email?: string | null
+          festival_greetings_consent_at?: string | null
+          festival_greetings_opt_in?: boolean
+          full_name: string
+          id?: string
+          inquiry_type: string
+          monthly_updates_consent_at?: string | null
+          monthly_updates_opt_in?: boolean
+          phone: string
+          plot_size_sq_yards?: number | null
+          preferred_visit_date?: string | null
+          source?: string
+        }
+        Update: {
+          consent_version?: string | null
+          created_at?: string
+          email?: string | null
+          festival_greetings_consent_at?: string | null
+          festival_greetings_opt_in?: boolean
+          full_name?: string
+          id?: string
+          inquiry_type?: string
+          monthly_updates_consent_at?: string | null
+          monthly_updates_opt_in?: boolean
+          phone?: string
+          plot_size_sq_yards?: number | null
+          preferred_visit_date?: string | null
+          source?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
