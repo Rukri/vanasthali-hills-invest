@@ -1,1284 +1,1027 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vanasthali Hills - Premium Land Investment</title>
-    <meta name="description" content="Invest in Vanasthali Hills - Premium plots surrounded by nature with exceptional ROI. Located just 10 minutes from Nagole, Hyderabad." />
-    
-    <!-- Favicon -->
-    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1946/1946488.png" type="image/png">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
-    
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vanasthali Hills | Buy &amp; Sell Plots near Nagole, Hyderabad</title>
+    <meta name="description" content="Explore Vanasthali Hills near Nagole, Hyderabad. Enquire about buying a residential plot or selling your plot, and explore nearby facilities on the map." />
+    <meta property="og:title" content="Vanasthali Hills | Buy &amp; Sell Plots near Nagole" />
+    <meta property="og:description" content="A local guide to Vanasthali Hills plots, nearby places, buying and selling enquiries." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
-        
-        body {
-            font-family: 'Inter', sans-serif;
-        }
-        
-        .animate-pulse {
-            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-        }
-        
-        @keyframes pulse {
-            0%, 100% {
-                opacity: 1;
-            }
-            50% {
-                opacity: .5;
-            }
-        }
-        
-        .animate-bounce {
-            animation: bounce 1s infinite;
-        }
-        
-        @keyframes bounce {
-            0%, 100% {
-                transform: translateY(-25%);
-                animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
-            }
-            50% {
-                transform: translateY(0);
-                animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
-            }
-        }
-        
-        .animate-fade-in {
-            animation: fadeIn 0.5s ease-in;
-        }
-        
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(10px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-        
-        .glass-effect {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-        }
-        
-        .gradient-text {
-            background: linear-gradient(45deg, #10b981, #059669);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-        
-        .hover-scale {
-            transition: transform 0.3s ease;
-        }
-        
-        .hover-scale:hover {
-            transform: scale(1.05);
-        }
-        
-        .shadow-xl {
-            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-        }
-        
-        .shadow-2xl {
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
-        }
+      :root {
+        color-scheme: light;
+        --background: #ffffff;
+        --surface: #f3f6f1;
+        --surface-strong: #e8eee6;
+        --ink: #1c2924;
+        --muted: #64716a;
+        --forest: #173f35;
+        --forest-light: #2a5b4b;
+        --leaf: #7d9a64;
+        --gold: #c28a3c;
+        --gold-soft: #f0dfc3;
+        --line: #dce4dc;
+        --white: #ffffff;
+        --error: #9c3d31;
+        --success: #245c43;
+        --hero-shade: linear-gradient(90deg, rgba(13, 35, 29, 0.88) 0%, rgba(13, 35, 29, 0.72) 42%, rgba(13, 35, 29, 0.16) 100%);
+        --shadow-soft: 0 16px 38px rgba(21, 51, 41, 0.12);
+        --radius-small: 6px;
+        --content-width: 1160px;
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+      body {
+        margin: 0;
+        background: var(--background);
+        color: var(--ink);
+        font-family: "DM Sans", system-ui, sans-serif;
+        line-height: 1.6;
+      }
+      img { display: block; max-width: 100%; }
+      button, input, select { font: inherit; }
+      button, a { -webkit-tap-highlight-color: transparent; }
+      a { color: inherit; }
+      a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+        outline: 3px solid var(--gold);
+        outline-offset: 3px;
+      }
+      .skip-link {
+        position: absolute;
+        left: 12px;
+        top: -60px;
+        z-index: 1000;
+        padding: 10px 14px;
+        background: var(--white);
+        color: var(--forest);
+      }
+      .skip-link:focus { top: 12px; }
+      .wrap { width: min(var(--content-width), calc(100% - 40px)); margin-inline: auto; }
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        margin: 0 0 14px;
+        color: var(--forest-light);
+        font-size: 0.78rem;
+        font-weight: 700;
+        text-transform: uppercase;
+      }
+      .eyebrow::before { width: 25px; height: 1px; background: var(--gold); content: ""; }
+      h1, h2, h3, p { margin-top: 0; }
+      h1, h2, .display-serif { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; }
+      h2 { margin-bottom: 12px; font-size: 2.5rem; line-height: 1.08; }
+      h3 { margin-bottom: 8px; line-height: 1.2; }
+      .section-intro { max-width: 680px; margin: 0 auto 38px; text-align: center; }
+      .section-intro p { margin-bottom: 0; color: var(--muted); font-size: 1.04rem; }
+      .section { padding: 88px 0; }
+      .section--soft { background: var(--surface); }
+      .section--forest { background: var(--forest); color: var(--white); }
+      .section--forest .eyebrow { color: #d9e5d7; }
+      .section--forest .section-intro p { color: #d3ded7; }
+
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: rgba(255, 255, 255, 0.97);
+        border-bottom: 1px solid var(--line);
+      }
+      .header-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+      .brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; }
+      .brand-mark {
+        width: 40px;
+        height: 40px;
+        display: grid;
+        place-items: center;
+        border-radius: var(--radius-small);
+        background: var(--forest);
+        color: var(--white);
+        font-family: "DM Serif Display", Georgia, serif;
+        font-size: 1.05rem;
+      }
+      .brand-copy { display: grid; line-height: 1.15; }
+      .brand-copy strong { color: var(--forest); font-size: 0.97rem; }
+      .brand-copy span { margin-top: 4px; color: var(--muted); font-size: 0.69rem; }
+      .main-nav { display: flex; align-items: center; gap: 23px; }
+      .main-nav a { color: var(--ink); font-size: 0.88rem; font-weight: 600; text-decoration: none; }
+      .main-nav a:hover { color: var(--forest-light); }
+      .nav-toggle { display: none; width: 42px; height: 42px; border: 1px solid var(--line); border-radius: var(--radius-small); background: var(--white); color: var(--forest); }
+      .button {
+        min-height: 48px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 12px 20px;
+        border: 1px solid transparent;
+        border-radius: var(--radius-small);
+        background: var(--forest);
+        color: var(--white);
+        font-weight: 700;
+        text-decoration: none;
+        cursor: pointer;
+        transition: background-color 160ms ease, transform 160ms ease, border-color 160ms ease;
+      }
+      .button:hover { background: var(--forest-light); transform: translateY(-1px); }
+      .button--gold { background: var(--gold); color: var(--ink); }
+      .button--gold:hover { background: #d5a252; }
+      .button--outline { border-color: rgba(255, 255, 255, 0.64); background: transparent; color: var(--white); }
+      .button--outline:hover { background: rgba(255, 255, 255, 0.12); }
+      .button--light { border-color: var(--line); background: var(--white); color: var(--forest); }
+      .button--light:hover { background: var(--surface); }
+      .button--small { min-height: 40px; padding: 9px 14px; font-size: 0.84rem; }
+
+      .hero {
+        position: relative;
+        min-height: 690px;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+        isolation: isolate;
+        background: var(--forest);
+        color: var(--white);
+      }
+      .hero-image, .hero-shade { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; }
+      .hero-image { object-fit: cover; object-position: center 57%; }
+      .hero-shade { background: var(--hero-shade); }
+      .hero-content { width: min(var(--content-width), calc(100% - 40px)); margin: 0 auto; padding: 92px 0 118px; }
+      .hero-kicker { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 21px; color: #e8eeda; font-size: 0.92rem; font-weight: 600; }
+      .hero-kicker svg { flex: 0 0 auto; color: #e3b15f; }
+      .hero h1 { max-width: 760px; margin-bottom: 18px; font-size: 4.5rem; line-height: 0.98; }
+      .hero h1 span { display: block; color: #e7c181; }
+      .hero-lede { max-width: 620px; margin-bottom: 29px; color: rgba(255, 255, 255, 0.9); font-size: 1.1rem; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+      .hero-caption { position: absolute; right: 22px; bottom: 17px; color: rgba(255,255,255,0.82); font-size: 0.72rem; }
+      .hero-bottom-note { position: absolute; bottom: 0; left: 50%; width: min(var(--content-width), calc(100% - 40px)); padding: 18px 0; transform: translateX(-50%); border-top: 1px solid rgba(255,255,255,0.24); color: rgba(255,255,255,0.88); font-size: 0.86rem; }
+
+      .facts { padding: 24px 0; border-bottom: 1px solid var(--line); }
+      .facts-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+      .fact { padding: 8px 26px; border-right: 1px solid var(--line); }
+      .fact:first-child { padding-left: 0; }
+      .fact:last-child { border-right: 0; }
+      .fact strong { display: block; color: var(--forest); font-size: 1.1rem; }
+      .fact span { color: var(--muted); font-size: 0.84rem; }
+
+      .service-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+      .service-panel { min-height: 300px; display: flex; flex-direction: column; align-items: flex-start; padding: 34px; border-top: 3px solid var(--gold); background: var(--surface); }
+      .service-panel--sell { border-color: var(--forest-light); background: #eff3ee; }
+      .service-icon { width: 44px; height: 44px; display: grid; place-items: center; margin-bottom: 20px; border-radius: 50%; background: var(--gold-soft); color: var(--forest); }
+      .service-panel--sell .service-icon { background: #d7e5dc; }
+      .service-panel h3 { margin-bottom: 12px; font-family: "DM Serif Display", Georgia, serif; font-size: 1.7rem; font-weight: 400; }
+      .service-panel p { max-width: 440px; margin-bottom: 22px; color: var(--muted); }
+      .service-panel .button { margin-top: auto; }
+
+      .price-journey { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; max-width: 850px; margin: 0 auto; }
+      .price-point { padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.25); }
+      .price-point span { display: block; color: #d3ded7; font-size: 0.84rem; }
+      .price-point strong { display: block; margin-top: 7px; color: #f1ce91; font-family: "DM Serif Display", Georgia, serif; font-size: 2.25rem; font-weight: 400; line-height: 1.1; }
+      .price-arrow { color: #c9d8c8; font-size: 1.8rem; }
+      .price-note { max-width: 850px; margin: 18px auto 0; color: #d3ded7; font-size: 0.78rem; }
+
+      .calculator { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 46px; align-items: center; }
+      .calculator-copy p { color: var(--muted); }
+      .calculator-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+      .field { display: grid; gap: 7px; }
+      .field label { color: var(--ink); font-size: 0.85rem; font-weight: 700; }
+      .field input, .field select {
+        width: 100%;
+        min-height: 48px;
+        padding: 10px 12px;
+        border: 1px solid var(--line);
+        border-radius: var(--radius-small);
+        background: var(--white);
+        color: var(--ink);
+      }
+      .field--wide { grid-column: 1 / -1; }
+      input[type="range"] { min-height: 26px; padding-inline: 0; accent-color: var(--forest-light); }
+      .range-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 0.8rem; }
+      .scenario-output { grid-column: 1 / -1; padding: 18px; border-left: 3px solid var(--gold); background: var(--surface); }
+      .scenario-output strong { display: block; color: var(--forest); font-family: "DM Serif Display", Georgia, serif; font-size: 1.8rem; font-weight: 400; }
+      .scenario-output p { margin: 4px 0 0; color: var(--muted); font-size: 0.82rem; }
+
+      .location-layout { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(340px, 0.95fr); gap: 34px; align-items: start; }
+      .location-copy { max-width: 600px; margin-bottom: 22px; color: var(--muted); }
+      .map-canvas { width: 100%; height: 520px; border-radius: var(--radius-small); background: var(--surface-strong); }
+      .map-shell { position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-small); background: var(--surface); box-shadow: var(--shadow-soft); }
+      .map-message { min-height: 520px; display: grid; place-items: center; padding: 24px; color: var(--muted); text-align: center; }
+      .map-caption { margin: 9px 0 0; color: var(--muted); font-size: 0.76rem; }
+      .places-panel { min-width: 0; }
+      .place-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+      .place-tab { min-height: 38px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--white); color: var(--ink); font-size: 0.8rem; font-weight: 600; cursor: pointer; }
+      .place-tab[aria-selected="true"] { border-color: var(--forest); background: var(--forest); color: var(--white); }
+      .places-list { display: grid; gap: 0; border-top: 1px solid var(--line); }
+      .place-row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 14px; padding: 16px 2px; border-bottom: 1px solid var(--line); }
+      .place-row h3 { margin: 0 0 4px; font-size: 0.94rem; }
+      .place-row p { margin: 0; color: var(--muted); font-size: 0.77rem; }
+      .place-actions { display: flex; align-items: center; gap: 8px; }
+      .place-distance { min-width: 56px; color: var(--forest-light); font-size: 0.78rem; font-weight: 700; text-align: right; }
+      .place-link { color: var(--forest); font-size: 0.78rem; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+      .places-state { padding: 24px 0; color: var(--muted); font-size: 0.9rem; }
+      .map-legend { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 15px; color: var(--muted); font-size: 0.78rem; }
+      .legend-item { display: inline-flex; align-items: center; gap: 7px; }
+      .legend-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--gold); }
+      .legend-dot--site { background: var(--forest); }
+
+      .concept-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 44px; align-items: center; }
+      .concept-image { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-small); }
+      .image-note { margin: 8px 0 0; color: var(--muted); font-size: 0.74rem; }
+      .concept-copy p { color: var(--muted); }
+      .concept-list { display: grid; gap: 12px; margin: 22px 0 26px; padding: 0; list-style: none; }
+      .concept-list li { display: flex; gap: 10px; align-items: flex-start; }
+      .concept-list svg { flex: 0 0 auto; margin-top: 4px; color: var(--forest-light); }
+
+      .story-line { max-width: 900px; display: grid; grid-template-columns: auto 1fr; gap: 22px; align-items: start; margin: 0 auto; padding: 30px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .quote-mark { color: var(--gold); font-family: Georgia, serif; font-size: 3.8rem; line-height: 0.8; }
+      .story-line blockquote { margin: 0; font-family: "DM Serif Display", Georgia, serif; font-size: 1.75rem; line-height: 1.3; }
+      .story-line p { margin: 12px 0 0; color: var(--muted); font-size: 0.78rem; }
+
+      .trust-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+      .trust-item { padding: 19px 0 0; border-top: 2px solid var(--gold); }
+      .trust-item h3 { color: var(--forest); font-size: 1rem; }
+      .trust-item p { margin: 0; color: var(--muted); font-size: 0.84rem; }
+
+      .inquiry-layout { display: grid; grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr); gap: 54px; align-items: start; }
+      .inquiry-copy p { color: #d7e1d8; }
+      .contact-detail { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+      .inquiry-form { display: grid; gap: 16px; padding: 28px; border-radius: var(--radius-small); background: var(--white); color: var(--ink); }
+      .inquiry-form .field label { color: var(--ink); }
+      .inquiry-form .field input, .inquiry-form .field select { border-color: var(--line); }
+      .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+      .consent-list { display: grid; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: var(--radius-small); background: var(--surface); }
+      .consent-option { display: grid; grid-template-columns: 20px 1fr; gap: 9px; align-items: start; color: var(--ink); font-size: 0.8rem; }
+      .consent-option input { margin-top: 3px; accent-color: var(--forest); }
+      .consent-note { margin: -4px 0 0; color: var(--muted); font-size: 0.75rem; }
+      .form-status { min-height: 24px; margin: 0; font-size: 0.88rem; }
+      .form-status[data-state="error"] { color: var(--error); }
+      .form-status[data-state="success"] { color: var(--success); }
+      .success-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+      .success-actions[hidden] { display: none; }
+      .honeypot { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+      .privacy-note { margin: 0; color: var(--muted); font-size: 0.74rem; }
+
+      .faq-list { max-width: 860px; margin: 0 auto; border-top: 1px solid var(--line); }
+      .faq-item { padding: 17px 0; border-bottom: 1px solid var(--line); }
+      .faq-item summary { display: flex; align-items: center; justify-content: space-between; gap: 18px; color: var(--forest); font-weight: 700; cursor: pointer; list-style: none; }
+      .faq-item summary::-webkit-details-marker { display: none; }
+      .faq-item summary::after { content: "+"; color: var(--gold); font-size: 1.35rem; }
+      .faq-item[open] summary::after { content: "−"; }
+      .faq-item p { max-width: 760px; margin: 11px 0 0; color: var(--muted); font-size: 0.9rem; }
+
+      .site-footer { padding: 36px 0 92px; background: #142f28; color: var(--white); }
+      .footer-inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 28px; }
+      .footer-copy { max-width: 520px; color: #d3ded7; font-size: 0.84rem; }
+      .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+      .footer-links a { color: #f1d29c; font-size: 0.84rem; font-weight: 600; }
+      .copyright { margin: 24px 0 0; padding-top: 17px; border-top: 1px solid rgba(255,255,255,0.22); color: #c5d1c9; font-size: 0.72rem; }
+      .floating-contact { position: fixed; right: 20px; bottom: 20px; z-index: 90; display: grid; gap: 10px; }
+      .floating-contact a { width: 52px; height: 52px; display: grid; place-items: center; border: 2px solid var(--white); border-radius: 50%; background: var(--forest); color: var(--white); box-shadow: var(--shadow-soft); }
+      .floating-contact a:first-child { background: var(--gold); color: var(--ink); }
+      .floating-contact svg { width: 23px; height: 23px; }
+      .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+      @media (max-width: 900px) {
+        .main-nav { position: absolute; top: 76px; right: 20px; left: 20px; display: none; align-items: stretch; padding: 17px; border: 1px solid var(--line); border-radius: var(--radius-small); background: var(--white); box-shadow: var(--shadow-soft); }
+        .main-nav[data-open="true"] { display: grid; gap: 0; }
+        .main-nav a { padding: 12px 6px; border-bottom: 1px solid var(--line); }
+        .main-nav a:last-child { border-bottom: 0; }
+        .nav-toggle { display: grid; place-items: center; }
+        .header-contact { display: none; }
+        .location-layout, .calculator, .inquiry-layout { grid-template-columns: 1fr; }
+        .location-layout { gap: 26px; }
+        .map-canvas, .map-message { height: 440px; min-height: 440px; }
+        .concept-layout { gap: 28px; }
+        .trust-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      }
+      @media (max-width: 620px) {
+        .wrap { width: min(var(--content-width), calc(100% - 32px)); }
+        .section { padding: 64px 0; }
+        h2 { font-size: 2rem; }
+        .header-inner { min-height: 68px; }
+        .main-nav { top: 68px; right: 16px; left: 16px; }
+        .hero { min-height: 620px; align-items: flex-start; }
+        .hero-image { object-position: 57% center; }
+        .hero-shade { background: linear-gradient(90deg, rgba(13,35,29,0.86), rgba(13,35,29,0.54)); }
+        .hero-content { width: calc(100% - 32px); padding: 90px 0 130px; }
+        .hero h1 { max-width: 440px; font-size: 3.25rem; }
+        .hero-lede { font-size: 1rem; }
+        .hero-actions { align-items: stretch; flex-direction: column; max-width: 330px; }
+        .hero-actions .button { width: 100%; }
+        .hero-caption { right: 16px; bottom: 58px; font-size: 0.66rem; }
+        .hero-bottom-note { width: calc(100% - 32px); font-size: 0.77rem; }
+        .facts-grid { grid-template-columns: 1fr; }
+        .fact, .fact:first-child { padding: 12px 0; border-right: 0; border-bottom: 1px solid var(--line); }
+        .fact:last-child { border-bottom: 0; }
+        .service-grid { grid-template-columns: 1fr; gap: 14px; }
+        .service-panel { min-height: 0; padding: 25px; }
+        .price-journey { grid-template-columns: 1fr; gap: 8px; }
+        .price-arrow { transform: rotate(90deg); justify-self: center; }
+        .price-point { padding: 13px 0; }
+        .calculator-form, .form-grid { grid-template-columns: 1fr; }
+        .field--wide, .scenario-output { grid-column: auto; }
+        .location-layout { grid-template-columns: minmax(0,1fr); }
+        .map-canvas, .map-message { height: 360px; min-height: 360px; }
+        .place-row { grid-template-columns: 1fr; gap: 8px; }
+        .place-actions { justify-content: space-between; }
+        .concept-layout { grid-template-columns: 1fr; }
+        .concept-image { order: 0; }
+        .story-line { grid-template-columns: 1fr; gap: 4px; }
+        .story-line blockquote { font-size: 1.45rem; }
+        .trust-grid { grid-template-columns: 1fr; gap: 17px; }
+        .inquiry-form { padding: 20px; }
+        .footer-inner { flex-direction: column; }
+        .floating-contact { right: 12px; bottom: 12px; }
+        .floating-contact a { width: 48px; height: 48px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+      }
     </style>
-</head>
-<body class="bg-gradient-to-b from-green-50 to-white">
-    <!-- Hero Section -->
-    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
-        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1501854140801-50d01698950b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80')"></div>
-        
-        <div class="relative z-10 text-center text-white px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
-            <div class="mb-6">
-                <span class="inline-flex items-center px-4 py-2 bg-green-600/80 rounded-full text-sm font-medium mb-4">
-                    <i data-lucide="map-pin" class="w-4 h-4 mr-2"></i>
-                    Just 10 Minutes from Nagole, Hyderabad
-                </span>
-            </div>
-            
-            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
-                Invest Where
-                <span class="block text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-yellow-400">
-                    Nature Meets High Returns
-                </span>
-            </h1>
-            
-            <p class="text-xl md:text-2xl mb-4 opacity-90 max-w-4xl mx-auto">
-                Plots in Vanasthali Hills – Surrounded by Lake, Forest & Hills
-            </p>
-            
-            <p class="text-lg md:text-xl mb-8 font-semibold text-yellow-300">
-                From ₹1,500 to ₹35,000/sq.yd in 10 Years – 25% Annual ROI
-            </p>
-            
-            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                <a href="https://wa.me/919701740375?text=Hi, I'm interested in Vanasthali Hills plots" target="_blank" rel="noopener noreferrer">
-                    <button class="bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white px-8 py-4 text-lg font-semibold rounded-full shadow-2xl hover-scale transition-all duration-300">
-                        💬 Contact on WhatsApp
-                    </button>
-                </a>
-            </div>
-            
-            <div class="mt-16 animate-bounce">
-                <i data-lucide="arrow-down" class="w-8 h-8 mx-auto text-white/70"></i>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Invest Section -->
-    <section class="py-16 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                    Why Vanasthali Hills is the 
-                    <span class="text-green-600"> Best Investment</span>
-                </h2>
-                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-                    Prime location surrounded by nature with exceptional growth potential
-                </p>
-            </div>
-            
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="flex items-start space-x-4 p-6 bg-gradient-to-br from-green-50 to-white rounded-xl border border-green-100 hover:shadow-lg transition-all duration-300 hover-scale">
-                    <div class="flex-shrink-0">
-                        <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center">
-                            <i data-lucide="check" class="w-5 h-5 text-white"></i>
-                        </div>
-                    </div>
-                    <p class="text-gray-800 font-medium text-lg">Forest on 3 sides, lake view plots</p>
-                </div>
-                
-                <div class="flex items-start space-x-4 p-6 bg-gradient-to-br from-green-50 to-white rounded-xl border border-green-100 hover:shadow-lg transition-all duration-300 hover-scale">
-                    <div class="flex-shrink-0">
-                        <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center">
-                            <i data-lucide="check" class="w-5 h-5 text-white"></i>
-                        </div>
-                    </div>
-                    <p class="text-gray-800 font-medium text-lg">Upcoming gated villas & apartments</p>
-                </div>
-                
-                <div class="flex items-start space-x-4 p-6 bg-gradient-to-br from-green-50 to-white rounded-xl border border-green-100 hover:shadow-lg transition-all duration-300 hover-scale">
-                    <div class="flex-shrink-0">
-                        <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center">
-                            <i data-lucide="check" class="w-5 h-5 text-white"></i>
-                        </div>
-                    </div>
-                    <p class="text-gray-800 font-medium text-lg">Excellent appreciation potential</p>
-                </div>
-                
-                <div class="flex items-start space-x-4 p-6 bg-gradient-to-br from-green-50 to-white rounded-xl border border-green-100 hover:shadow-lg transition-all duration-300 hover-scale">
-                    <div class="flex-shrink-0">
-                        <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center">
-                            <i data-lucide="check" class="w-5 h-5 text-white"></i>
-                        </div>
-                    </div>
-                    <p class="text-gray-800 font-medium text-lg">Located on 120-ft road, 10 mins from Nagole</p>
-                </div>
-                
-                <div class="flex items-start space-x-4 p-6 bg-gradient-to-br from-green-50 to-white rounded-xl border border-green-100 hover:shadow-lg transition-all duration-300 hover-scale">
-                    <div class="flex-shrink-0">
-                        <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center">
-                            <i data-lucide="check" class="w-5 h-5 text-white"></i>
-                        </div>
-                    </div>
-                    <p class="text-gray-800 font-medium text-lg">Fully legal, clear title, spot registration</p>
-                </div>
-                
-                <div class="flex items-start space-x-4 p-6 bg-gradient-to-br from-green-50 to-white rounded-xl border border-green-100 hover:shadow-lg transition-all duration-300 hover-scale">
-                    <div class="flex-shrink-0">
-                        <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center">
-                            <i data-lucide="check" class="w-5 h-5 text-white"></i>
-                        </div>
-                    </div>
-                    <p class="text-gray-800 font-medium text-lg">Fastest-growing zone in East Hyderabad</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ROI Section -->
-    <section class="py-16 bg-gradient-to-br from-green-900 via-green-800 to-green-700 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">
-                    Your Land, Your <span class="text-yellow-400">Wealth</span>
-                </h2>
-                <p class="text-xl opacity-90 max-w-3xl mx-auto">
-                    See how Vanasthali Hills has transformed investments into wealth
-                </p>
-            </div>
-            
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-                <div class="glass-effect p-6 text-center rounded-lg hover:bg-white/20 transition-all duration-300">
-                    <div class="text-3xl font-bold text-yellow-400 mb-2" id="old-price">₹1,500</div>
-                    <div class="text-sm opacity-90">Price 10 Years Ago</div>
-                    <div class="text-xs opacity-70">per sq.yd</div>
-                </div>
-                
-                <div class="glass-effect p-6 text-center rounded-lg hover:bg-white/20 transition-all duration-300">
-                    <div class="text-3xl font-bold text-green-400 mb-2" id="current-price">₹35,000</div>
-                    <div class="text-sm opacity-90">Current Price</div>
-                    <div class="text-xs opacity-70">per sq.yd</div>
-                </div>
-                
-                <div class="glass-effect p-6 text-center rounded-lg hover:bg-white/20 transition-all duration-300">
-                    <div class="text-3xl font-bold text-yellow-400 mb-2" id="roi">25%</div>
-                    <div class="text-sm opacity-90">Annual ROI</div>
-                    <div class="text-xs opacity-70">Consistent Growth</div>
-                </div>
-                
-                <div class="glass-effect p-6 text-center rounded-lg hover:bg-white/20 transition-all duration-300">
-                    <div class="text-3xl font-bold text-green-400 mb-2" id="future-price">₹50,000+</div>
-                    <div class="text-sm opacity-90">Expected in 5 Years</div>
-                    <div class="text-xs opacity-70">per sq.yd</div>
-                </div>
-            </div>
-            
-            <div class="max-w-4xl mx-auto">
-                <div class="glass-effect p-8 rounded-lg">
-                    <blockquote class="text-center">
-                        <div class="text-6xl text-yellow-400 mb-4">"</div>
-                        <p class="text-xl md:text-2xl font-medium mb-6 italic">
-                            Bought 300 sq.yd for ₹4.5 Lakhs in 2014. Now worth ₹1 Cr+. Best decision of my life.
-                        </p>
-                        <footer class="text-lg opacity-90">
-                            — Rajesh Kumar, Satisfied Investor
-                        </footer>
-                    </blockquote>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Investment Calculator -->
-    <section class="py-16 bg-gradient-to-br from-blue-50 to-indigo-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <div class="inline-flex items-center bg-blue-100 px-4 py-2 rounded-full mb-6">
-                    <i data-lucide="calculator" class="w-5 h-5 text-blue-600 mr-2"></i>
-                    <span class="text-blue-700 font-semibold">Investment Calculator</span>
-                </div>
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                    Calculate Your 
-                    <span class="text-blue-600"> Future Wealth</span>
-                </h2>
-                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-                    See how your investment in Vanasthali Hills can grow with our proven 25% annual ROI
-                </p>
-            </div>
-
-            <div class="max-w-6xl mx-auto">
-                <div class="grid lg:grid-cols-2 gap-8">
-                    <!-- Calculator Inputs -->
-                    <div class="bg-white shadow-xl rounded-lg p-8">
-                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Investment Details</h3>
-                        
-                        <div class="space-y-6">
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">
-                                    Investment Amount (₹)
-                                </label>
-                                <input type="number" id="investment-amount" value="500000" min="100000" step="50000" class="w-full text-lg border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
-                                <div class="flex gap-2 mt-2">
-                                    <button onclick="setInvestment(500000)" class="text-xs px-3 py-1 border border-gray-300 rounded hover:bg-gray-50">₹5L</button>
-                                    <button onclick="setInvestment(1000000)" class="text-xs px-3 py-1 border border-gray-300 rounded hover:bg-gray-50">₹10L</button>
-                                    <button onclick="setInvestment(2000000)" class="text-xs px-3 py-1 border border-gray-300 rounded hover:bg-gray-50">₹20L</button>
-                                    <button onclick="setInvestment(5000000)" class="text-xs px-3 py-1 border border-gray-300 rounded hover:bg-gray-50">₹50L</button>
-                                </div>
-                            </div>
-
-                            <div>
-                                <label class="block text-sm font-medium text-gray-700 mb-2">
-                                    Investment Period (Years)
-                                </label>
-                                <input type="number" id="investment-years" value="5" min="1" max="15" class="w-full text-lg border border-gray-300 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
-                                <div class="flex gap-2 mt-2">
-                                    <button onclick="setYears(3)" class="text-xs px-3 py-1 border border-gray-300 rounded hover:bg-gray-50">3 Years</button>
-                                    <button onclick="setYears(5)" class="text-xs px-3 py-1 border border-gray-300 rounded hover:bg-gray-50">5 Years</button>
-                                    <button onclick="setYears(7)" class="text-xs px-3 py-1 border border-gray-300 rounded hover:bg-gray-50">7 Years</button>
-                                    <button onclick="setYears(10)" class="text-xs px-3 py-1 border border-gray-300 rounded hover:bg-gray-50">10 Years</button>
-                                </div>
-                            </div>
-
-                            <div class="bg-blue-50 rounded-lg p-4">
-                                <p class="text-blue-800 text-sm font-medium">
-                                    📈 Based on historical 25% annual ROI from Vanasthali Hills
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Results -->
-                    <div class="bg-gradient-to-br from-green-500 to-blue-600 text-white shadow-xl rounded-lg p-8">
-                        <h3 class="text-2xl font-bold mb-6 flex items-center">
-                            <i data-lucide="trending-up" class="w-6 h-6 mr-2"></i>
-                            Projected Returns
-                        </h3>
-                        
-                        <div class="space-y-6">
-                            <div class="bg-white/10 rounded-lg p-4">
-                                <div class="text-sm opacity-90 mb-1">Initial Investment</div>
-                                <div class="text-2xl font-bold" id="initial-investment">₹5,00,000</div>
-                            </div>
-
-                            <div class="bg-white/10 rounded-lg p-4">
-                                <div class="text-sm opacity-90 mb-1">Future Value (<span id="years-display">5</span> years)</div>
-                                <div class="text-3xl font-bold text-yellow-300" id="future-value">₹15,25,879</div>
-                            </div>
-
-                            <div class="bg-white/10 rounded-lg p-4">
-                                <div class="text-sm opacity-90 mb-1">Total Returns</div>
-                                <div class="text-2xl font-bold text-green-300" id="total-returns">+₹10,25,879</div>
-                            </div>
-
-                            <div class="bg-white/10 rounded-lg p-4">
-                                <div class="text-sm opacity-90 mb-1">ROI Percentage</div>
-                                <div class="text-2xl font-bold text-yellow-300" id="roi-percentage">205%</div>
-                            </div>
-
-                            <button class="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-3 rounded-lg">
-                                💰 Start This Investment Journey
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Connectivity Section -->
-    <section class="py-20 bg-gradient-to-br from-green-50 via-white to-emerald-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <div class="inline-flex items-center bg-green-100 px-4 py-2 rounded-full mb-6">
-                    <i data-lucide="map-pin" class="w-5 h-5 text-green-600 mr-2"></i>
-                    <span class="text-green-700 font-semibold">Prime Location</span>
-                </div>
-                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-                    Strategic Location,
-                    <span class="gradient-text"> Endless Possibilities</span>
-                </h2>
-                <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-                    Perfectly positioned with world-class connectivity to transform your investment into extraordinary returns
-                </p>
-            </div>
-            
-            <div class="grid lg:grid-cols-2 gap-12 items-start">
-                <!-- Connectivity Cards -->
-                <div class="space-y-6">
-                    <h3 class="text-2xl font-bold text-gray-900 mb-8 flex items-center">
-                        <i data-lucide="route" class="w-6 h-6 text-green-600 mr-3"></i>
-                        Connectivity Highlights
-                    </h3>
-                    
-                    <div class="bg-white/80 p-6 rounded-lg shadow-lg border-0 hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
-                        <div class="flex items-center justify-between">
-                            <div class="flex items-center space-x-4">
-                                <div class="w-14 h-14 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center">
-                                    <i data-lucide="map-pin" class="w-7 h-7 text-white"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-xl text-gray-900">Nagole</h4>
-                                    <p class="text-gray-600">5 km</p>
-                                </div>
-                            </div>
-                            <div class="text-right">
-                                <div class="bg-gradient-to-r from-green-500 to-emerald-600 text-white px-4 py-2 rounded-full font-bold text-lg">
-                                    10 min
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="bg-white/80 p-6 rounded-lg shadow-lg border-0 hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
-                        <div class="flex items-center justify-between">
-                            <div class="flex items-center space-x-4">
-                                <div class="w-14 h-14 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center">
-                                    <i data-lucide="route" class="w-7 h-7 text-white"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-xl text-gray-900">Uppal Metro</h4>
-                                    <p class="text-gray-600">8 km</p>
-                                </div>
-                            </div>
-                            <div class="text-right">
-                                <div class="bg-gradient-to-r from-green-500 to-emerald-600 text-white px-4 py-2 rounded-full font-bold text-lg">
-                                    15 min
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="bg-white/80 p-6 rounded-lg shadow-lg border-0 hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
-                        <div class="flex items-center justify-between">
-                            <div class="flex items-center space-x-4">
-                                <div class="w-14 h-14 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center">
-                                    <i data-lucide="route" class="w-7 h-7 text-white"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-xl text-gray-900">ORR @ Gowrelly</h4>
-                                    <p class="text-gray-600">12 km</p>
-                                </div>
-                            </div>
-                            <div class="text-right">
-                                <div class="bg-gradient-to-r from-green-500 to-emerald-600 text-white px-4 py-2 rounded-full font-bold text-lg">
-                                    15 min
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="bg-white/80 p-6 rounded-lg shadow-lg border-0 hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
-                        <div class="flex items-center justify-between">
-                            <div class="flex items-center space-x-4">
-                                <div class="w-14 h-14 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center">
-                                    <i data-lucide="route" class="w-7 h-7 text-white"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-xl text-gray-900">Warangal Highway</h4>
-                                    <p class="text-gray-600">15 km</p>
-                                </div>
-                            </div>
-                            <div class="text-right">
-                                <div class="bg-gradient-to-r from-green-500 to-emerald-600 text-white px-4 py-2 rounded-full font-bold text-lg">
-                                    20 min
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="bg-white/80 p-6 rounded-lg shadow-lg border-0 hover:shadow-xl transition-all duration-500 hover:-translate-y-2">
-                        <div class="flex items-center justify-between">
-                            <div class="flex items-center space-x-4">
-                                <div class="w-14 h-14 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center">
-                                    <i data-lucide="clock" class="w-7 h-7 text-white"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-xl text-gray-900">RGIA Airport</h4>
-                                    <p class="text-gray-600">35 km</p>
-                                </div>
-                            </div>
-                            <div class="text-right">
-                                <div class="bg-gradient-to-r from-green-500 to-emerald-600 text-white px-4 py-2 rounded-full font-bold text-lg">
-                                    45 min
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Interactive Map -->
-                <div class="lg:sticky lg:top-8">
-                    <div class="bg-white rounded-3xl p-6 shadow-2xl border border-gray-100">
-                        <div class="flex items-center justify-between mb-6">
-                            <h3 class="text-2xl font-bold text-gray-900">Location Map</h3>
-                            <div class="flex items-center text-green-600 bg-green-50 px-3 py-1 rounded-full">
-                                <i data-lucide="map-pin" class="w-4 h-4 mr-1"></i>
-                                <span class="text-sm font-medium">Live Location</span>
-                            </div>
-                        </div>
-                        
-                        <div class="relative rounded-2xl overflow-hidden shadow-lg">
-                            <iframe
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3808.4284985485825!2d78.5707!3d17.3238!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb99daeaebd2c7%3A0x88021c52e6e112be!2sVanasthali%20Hills%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1643789012345!5m2!1sen!2sin"
-                                width="100%"
-                                height="400"
-                                style="border: 0;"
-                                allowfullscreen
-                                loading="lazy"
-                                referrerpolicy="no-referrer-when-downgrade"
-                                class="w-full h-96"
-                                title="Vanasthali Hills Location">
-                            </iframe>
-                            <div class="absolute inset-0 pointer-events-none bg-gradient-to-t from-black/5 to-transparent"></div>
-                        </div>
-                        
-                        <div class="mt-6 p-4 bg-gradient-to-r from-green-50 to-emerald-50 rounded-xl border border-green-100">
-                            <div class="flex items-center space-x-3">
-                                <div class="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
-                                <p class="text-green-800 font-medium">
-                                    📍 Vanasthali Hills, Near Nagole, Hyderabad
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Infrastructure Section -->
-    <section class="py-16 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                    Nearby Infrastructure & 
-                    <span class="text-green-600"> Facilities</span>
-                </h2>
-                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-                    Everything you need for modern living is just minutes away
-                </p>
-            </div>
-            
-            <div class="max-w-6xl mx-auto">
-                <div class="flex flex-wrap justify-center gap-4 mb-8">
-                    <button onclick="showTab('hospitals')" id="tab-hospitals" class="px-6 py-3 rounded-full font-medium transition-all duration-300 bg-green-600 text-white shadow-lg">
-                        🏥 Hospitals
-                    </button>
-                    <button onclick="showTab('schools')" id="tab-schools" class="px-6 py-3 rounded-full font-medium transition-all duration-300 bg-gray-100 text-gray-700 hover:bg-gray-200">
-                        🎓 Schools
-                    </button>
-                    <button onclick="showTab('shopping')" id="tab-shopping" class="px-6 py-3 rounded-full font-medium transition-all duration-300 bg-gray-100 text-gray-700 hover:bg-gray-200">
-                        🛒 Shopping
-                    </button>
-                    <button onclick="showTab('transport')" id="tab-transport" class="px-6 py-3 rounded-full font-medium transition-all duration-300 bg-gray-100 text-gray-700 hover:bg-gray-200">
-                        🚇 Transport
-                    </button>
-                    <button onclick="showTab('entertainment')" id="tab-entertainment" class="px-6 py-3 rounded-full font-medium transition-all duration-300 bg-gray-100 text-gray-700 hover:bg-gray-200">
-                        🎢 Entertainment
-                    </button>
-                    <button onclick="showTab('banking')" id="tab-banking" class="px-6 py-3 rounded-full font-medium transition-all duration-300 bg-gray-100 text-gray-700 hover:bg-gray-200">
-                        🏦 Banking
-                    </button>
-                </div>
-                
-                <div class="bg-white shadow-lg rounded-lg p-8">
-                    <div id="infrastructure-content" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        <!-- Content will be populated by JavaScript -->
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Countdown Timer -->
-    <section class="py-12 bg-gradient-to-r from-red-500 via-pink-500 to-purple-600 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="glass-effect shadow-2xl rounded-lg p-8 text-center">
-                <div class="flex items-center justify-center mb-6">
-                    <i data-lucide="zap" class="w-8 h-8 text-yellow-400 mr-3 animate-pulse"></i>
-                    <h2 class="text-2xl md:text-3xl font-bold">
-                        Limited Time Offer Ends Soon!
-                    </h2>
-                </div>
-
-                <p class="text-xl mb-8 opacity-90">
-                    Lock in current prices before the next price revision
-                </p>
-
-                <div class="grid grid-cols-4 gap-4 max-w-md mx-auto mb-8" id="countdown">
-                    <div class="bg-white/20 rounded-lg p-4">
-                        <div class="text-3xl font-bold" id="days">07</div>
-                        <div class="text-sm opacity-80">Days</div>
-                    </div>
-                    <div class="bg-white/20 rounded-lg p-4">
-                        <div class="text-3xl font-bold" id="hours">00</div>
-                        <div class="text-sm opacity-80">Hours</div>
-                    </div>
-                    <div class="bg-white/20 rounded-lg p-4">
-                        <div class="text-3xl font-bold" id="minutes">00</div>
-                        <div class="text-sm opacity-80">Minutes</div>
-                    </div>
-                    <div class="bg-white/20 rounded-lg p-4">
-                        <div class="text-3xl font-bold animate-pulse" id="seconds">00</div>
-                        <div class="text-sm opacity-80">Seconds</div>
-                    </div>
-                </div>
-
-                <div class="space-y-4">
-                    <a href="https://wa.me/919701740375?text=Hi, I'm interested in Vanasthali Hills plots" target="_blank" rel="noopener noreferrer">
-                        <button class="bg-yellow-500 hover:bg-yellow-600 text-black font-bold px-8 py-4 text-lg rounded-full shadow-2xl hover-scale transition-all duration-300">
-                            <i data-lucide="clock" class="w-5 h-5 mr-2 inline"></i>
-                            Contact Now
-                        </button>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Limited Plots Section -->
-    <section class="py-16 bg-gradient-to-br from-yellow-50 to-orange-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                    Limited Plots. 
-                    <span class="text-yellow-600"> Unlimited Returns.</span>
-                </h2>
-                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-                    Secure your investment today with limited inventory remaining
-                </p>
-            </div>
-            
-            <div class="max-w-4xl mx-auto">
-                <div class="bg-white shadow-xl border-2 border-yellow-200 mb-8 rounded-lg p-8 text-center">
-                    <div class="mb-6">
-                        <div class="text-6xl font-bold text-yellow-600 mb-2" id="plots-left">8</div>
-                        <div class="text-xl text-gray-700 font-medium">Premium Plots Available</div>
-                        <div class="text-sm text-gray-500">Ongoing registrations in progress</div>
-                    </div>
-                    
-                    <a href="https://wa.me/919701740375?text=Hi, I'm interested in Vanasthali Hills plots" target="_blank" rel="noopener noreferrer">
-                        <button class="bg-gradient-to-r from-yellow-600 to-orange-600 hover:from-yellow-700 hover:to-orange-700 text-white px-12 py-4 text-xl font-bold rounded-full shadow-2xl hover-scale transition-all duration-300">
-                            💼 Reserve Your Plot Now
-                        </button>
-                    </a>
-                </div>
-                
-                <div class="grid md:grid-cols-2 gap-6">
-                    <div class="flex items-center space-x-4 p-6 bg-white rounded-lg shadow-md">
-                        <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">
-                            ✓
-                        </div>
-                        <p class="text-gray-800 font-medium text-lg">100% legal plots with clear title</p>
-                    </div>
-                    
-                    <div class="flex items-center space-x-4 p-6 bg-white rounded-lg shadow-md">
-                        <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">
-                            ✓
-                        </div>
-                        <p class="text-gray-800 font-medium text-lg">Investor-friendly payment plans</p>
-                    </div>
-                    
-                    <div class="flex items-center space-x-4 p-6 bg-white rounded-lg shadow-md">
-                        <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">
-                            ✓
-                        </div>
-                        <p class="text-gray-800 font-medium text-lg">Custom villa construction support</p>
-                    </div>
-                    
-                    <div class="flex items-center space-x-4 p-6 bg-white rounded-lg shadow-md">
-                        <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">
-                            ✓
-                        </div>
-                        <p class="text-gray-800 font-medium text-lg">Spot registration facility</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Video Testimonials Section -->
-    <section class="py-16 bg-gradient-to-br from-purple-50 to-pink-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <div class="inline-flex items-center bg-purple-100 px-4 py-2 rounded-full mb-6">
-                    <i data-lucide="star" class="w-5 h-5 text-purple-600 mr-2"></i>
-                    <span class="text-purple-700 font-semibold">Success Stories</span>
-                </div>
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                    Real Investors, 
-                    <span class="text-purple-600"> Real Success Stories</span>
-                </h2>
-                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-                    See how Vanasthali Hills transformed their financial future
-                </p>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-8">
-                <div class="bg-white shadow-xl hover:shadow-2xl transition-all duration-300 overflow-hidden rounded-lg hover-scale">
-                    <div class="p-6">
-                        <div class="flex items-center space-x-1 mb-3">
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                        </div>
-
-                        <blockquote class="text-gray-700 italic mb-4 text-lg">
-                            "Best investment decision of my life. The returns exceeded all expectations."
-                        </blockquote>
-
-                        <div class="space-y-2">
-                            <div class="font-bold text-gray-900 text-lg">Rajesh Kumar</div>
-                            <div class="text-sm text-gray-600">Software Engineer</div>
-                            
-                            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
-                                <div>
-                                    <div class="text-xs text-gray-500">Investment Growth</div>
-                                    <div class="font-bold text-green-600 flex items-center">
-                                        <i data-lucide="trending-up" class="w-3 h-3 mr-1"></i>
-                                        ₹4.5L → ₹1.2Cr
-                                    </div>
-                                </div>
-                                <div class="text-right">
-                                    <div class="text-xs text-gray-500">Period</div>
-                                    <div class="font-semibold">2014-2024</div>
-                                </div>
-                            </div>
-                            
-                            <div class="text-center pt-2">
-                                <div class="bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold inline-block">
-                                    +2400% ROI
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="bg-white shadow-xl hover:shadow-2xl transition-all duration-300 overflow-hidden rounded-lg hover-scale">
-                    <div class="p-6">
-                        <div class="flex items-center space-x-1 mb-3">
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                        </div>
-
-                        <blockquote class="text-gray-700 italic mb-4 text-lg">
-                            "The location is perfect and the team is very professional. Highly recommended!"
-                        </blockquote>
-
-                        <div class="space-y-2">
-                            <div class="font-bold text-gray-900 text-lg">Priya Sharma</div>
-                            <div class="text-sm text-gray-600">Doctor</div>
-                            
-                            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
-                                <div>
-                                    <div class="text-xs text-gray-500">Investment Growth</div>
-                                    <div class="font-bold text-green-600 flex items-center">
-                                        <i data-lucide="trending-up" class="w-3 h-3 mr-1"></i>
-                                        ₹8L → ₹45L
-                                    </div>
-                                </div>
-                                <div class="text-right">
-                                    <div class="text-xs text-gray-500">Period</div>
-                                    <div class="font-semibold">2016-2024</div>
-                                </div>
-                            </div>
-                            
-                            <div class="text-center pt-2">
-                                <div class="bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold inline-block">
-                                    +560% ROI
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="bg-white shadow-xl hover:shadow-2xl transition-all duration-300 overflow-hidden rounded-lg hover-scale">
-                    <div class="p-6">
-                        <div class="flex items-center space-x-1 mb-3">
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                            <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
-                        </div>
-
-                        <blockquote class="text-gray-700 italic mb-4 text-lg">
-                            "Clear documentation, legal transparency, and excellent appreciation potential."
-                        </blockquote>
-
-                        <div class="space-y-2">
-                            <div class="font-bold text-gray-900 text-lg">Vikram Reddy</div>
-                            <div class="text-sm text-gray-600">Business Owner</div>
-                            
-                            <div class="flex items-center justify-between pt-3 border-t border-gray-100">
-                                <div>
-                                    <div class="text-xs text-gray-500">Investment Growth</div>
-                                    <div class="font-bold text-green-600 flex items-center">
-                                        <i data-lucide="trending-up" class="w-3 h-3 mr-1"></i>
-                                        ₹12L → ₹28L
-                                    </div>
-                                </div>
-                                <div class="text-right">
-                                    <div class="text-xs text-gray-500">Period</div>
-                                    <div class="font-semibold">2018-2024</div>
-                                </div>
-                            </div>
-                            
-                            <div class="text-center pt-2">
-                                <div class="bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold inline-block">
-                                    +233% ROI
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Carousel -->
-    <section class="py-16 bg-green-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                    Success Stories & 
-                    <span class="text-green-600"> Real Returns</span>
-                </h2>
-                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-                    Hear from investors who transformed their wealth with Vanasthali Hills
-                </p>
-            </div>
-            
-            <div class="max-w-4xl mx-auto">
-                <div class="bg-white shadow-xl rounded-lg p-8">
-                    <div class="text-center" id="testimonial-content">
-                        <!-- Testimonial content will be populated by JavaScript -->
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Lead Capture Form -->
-    <section class="py-16 bg-gradient-to-br from-green-800 to-green-900 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-4xl mx-auto text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold mb-4">
-                    Start Your Land 
-                    <span class="text-yellow-400"> Investment Journey</span>
-                </h2>
-                <p class="text-xl opacity-90">
-                    Get personalized investment advice and site visit booking
-                </p>
-            </div>
-            
-            <div class="max-w-2xl mx-auto">
-                <div class="glass-effect rounded-lg p-8">
-                    <form id="lead-form" class="space-y-6">
-                        <div class="grid md:grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-sm font-medium mb-2">Full Name</label>
-                                <input type="text" id="full-name" placeholder="Enter your full name" required class="w-full bg-white/20 border border-white/30 text-white placeholder-white/70 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-yellow-400">
-                            </div>
-                            <div>
-                                <label class="block text-sm font-medium mb-2">Phone Number</label>
-                                <input type="tel" id="phone-number" placeholder="+91 98765 43210" required class="w-full bg-white/20 border border-white/30 text-white placeholder-white/70 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-yellow-400">
-                            </div>
-                        </div>
-                        
-                        <div>
-                            <label class="block text-sm font-medium mb-2">Email Address</label>
-                            <input type="email" id="email" placeholder="your.email@example.com" required class="w-full bg-white/20 border border-white/30 text-white placeholder-white/70 rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-yellow-400">
-                        </div>
-                        
-                        <div>
-                            <label class="block text-sm font-medium mb-2">Preferred Visit Date</label>
-                            <input type="date" id="visit-date" class="w-full bg-white/20 border border-white/30 text-white rounded-md px-3 py-2 focus:outline-none focus:ring-2 focus:ring-yellow-400">
-                        </div>
-                        
-                        <button type="submit" id="submit-btn" class="w-full bg-gradient-to-r from-yellow-500 to-orange-500 hover:from-yellow-600 hover:to-orange-600 text-white py-4 text-lg font-bold rounded-full shadow-2xl hover-scale transition-all duration-300">
-                            📞 Send Details via WhatsApp
-                        </button>
-                        
-                        <p class="text-sm text-center opacity-90">
-                            By submitting, your details will be sent to our WhatsApp: +91 97017 40375
-                        </p>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Trust Section -->
-    <section class="py-16 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-                    Trust & 
-                    <span class="text-green-600"> Legal Assurance</span>
-                </h2>
-                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-                    Complete transparency and legal clarity for your peace of mind
-                </p>
-            </div>
-            
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="text-center hover:shadow-lg transition-all duration-300 hover-scale bg-white rounded-lg p-6">
-                    <div class="text-4xl mb-4">✅</div>
-                    <h3 class="font-bold text-lg text-gray-900 mb-2">RERA Approved</h3>
-                    <p class="text-gray-600">Government registered project</p>
-                </div>
-                
-                <div class="text-center hover:shadow-lg transition-all duration-300 hover-scale bg-white rounded-lg p-6">
-                    <div class="text-4xl mb-4">📋</div>
-                    <h3 class="font-bold text-lg text-gray-900 mb-2">Clear Title</h3>
-                    <p class="text-gray-600">No legal complications</p>
-                </div>
-                
-                <div class="text-center hover:shadow-lg transition-all duration-300 hover-scale bg-white rounded-lg p-6">
-                    <div class="text-4xl mb-4">⚡</div>
-                    <h3 class="font-bold text-lg text-gray-900 mb-2">Spot Registration</h3>
-                    <p class="text-gray-600">Immediate ownership transfer</p>
-                </div>
-                
-                <div class="text-center hover:shadow-lg transition-all duration-300 hover-scale bg-white rounded-lg p-6">
-                    <div class="text-4xl mb-4">🏗️</div>
-                    <h3 class="font-bold text-lg text-gray-900 mb-2">Development Permissions</h3>
-                    <p class="text-gray-600">All approvals in place</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Floating Buttons -->
-    <div id="floating-buttons" class="fixed bottom-6 right-6 z-50 flex-col gap-3 hidden">
-        <!-- WhatsApp Button -->
-        <a href="https://wa.me/919701740375?text=Hi, I'm interested in Vanasthali Hills plots" target="_blank" rel="noopener noreferrer" class="w-14 h-14 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center shadow-lg hover-scale transition-all duration-300 animate-pulse mb-3">
-            <span class="text-white text-xl">💬</span>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="Vanasthali Hills home">
+          <span class="brand-mark" aria-hidden="true">VH</span>
+          <span class="brand-copy"><strong>Vanasthali Hills</strong><span>Plots near Nagole · Hyderabad</span></span>
         </a>
-        
-        <!-- Phone Button -->
-        <a href="tel:+919701740375" class="w-14 h-14 bg-blue-600 hover:bg-blue-700 rounded-full flex items-center justify-center shadow-lg hover-scale transition-all duration-300">
-            <i data-lucide="phone" class="w-6 h-6 text-white"></i>
-        </a>
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation" data-open="false">
+          <a href="#buy-sell">Buy or sell</a>
+          <a href="#location">Nearby places</a>
+          <a href="#scenario">Investment tool</a>
+          <a href="#trust">What to verify</a>
+          <a href="#inquiry">Enquire</a>
+        </nav>
+        <div class="header-contact">
+          <a class="button button--small" href="https://wa.me/919701740375?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Vanasthali%20Hills." target="_blank" rel="noopener noreferrer">WhatsApp us</a>
+        </div>
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="page-title">
+        <img class="hero-image" src="/vanasthali-landscape.webp" alt="Illustrative landscape of plotted land, trees, a water edge and distant hills" fetchpriority="high" />
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="hero-kicker">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            Near Nagole · East Hyderabad
+          </p>
+          <h1 id="page-title">Vanasthali Hills<span>Land for your next chapter.</span></h1>
+          <p class="hero-lede">Explore plots to buy, or talk with a local team about selling yours. Get the location, nearby places and key details in one clear view.</p>
+          <div class="hero-actions">
+            <a class="button button--gold" href="#buy-sell">Explore buy &amp; sell options</a>
+            <a class="button button--outline" href="https://wa.me/919701740375?text=Hi%2C%20I%27m%20interested%20in%20Vanasthali%20Hills." target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+          </div>
+        </div>
+        <p class="hero-caption">Illustrative landscape — not a site photograph</p>
+        <div class="hero-bottom-note">Residential plots · Buying and selling assistance · Location details for East Hyderabad</div>
+      </section>
+
+      <section class="facts" aria-label="Project overview">
+        <div class="wrap facts-grid">
+          <div class="fact"><strong>Buy and sell</strong><span>One point of contact for both enquiries</span></div>
+          <div class="fact"><strong>Near Nagole</strong><span>Vanasthali Hills, Hyderabad</span></div>
+          <div class="fact"><strong><span id="plot-count">8</span> plots shown</strong><span>Confirm current availability before planning</span></div>
+        </div>
+      </section>
+
+      <section class="section" id="buy-sell">
+        <div class="wrap">
+          <div class="section-intro">
+            <p class="eyebrow">A local property partner</p>
+            <h2>Buying or selling, start with a clear conversation.</h2>
+            <p>Tell us what you’re looking for. We’ll help you understand the available information and the next step.</p>
+          </div>
+          <div class="service-grid">
+            <article class="service-panel">
+              <span class="service-icon" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/></svg></span>
+              <p class="eyebrow">For buyers</p>
+              <h3>Find a plot that fits your plans.</h3>
+              <p>Ask about plot sizes, current asking prices, location access and the paperwork you should review before deciding.</p>
+              <a class="button" href="#inquiry" data-intent="buy">Ask about buying</a>
+            </article>
+            <article class="service-panel service-panel--sell">
+              <span class="service-icon" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 20h18M5 20V8l7-4 7 4v12M9 20v-6h6v6M8 9h.01M16 9h.01"/></svg></span>
+              <p class="eyebrow">For owners</p>
+              <h3>Considering a sale? Start with your details.</h3>
+              <p>Share your plot size and preferred contact method. We can discuss an assessment without promising a sale price or timeline.</p>
+              <a class="button button--light" href="#inquiry" data-intent="sell">Ask about selling</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--forest" id="price-history">
+        <div class="wrap">
+          <div class="section-intro">
+            <p class="eyebrow">A price journey, with context</p>
+            <h2>Past price points are a starting point for questions—not a promise.</h2>
+            <p>Compare the figures shared for the project, then ask for supporting records and a current plot-specific quote.</p>
+          </div>
+          <div class="price-journey" aria-label="Project-reported historical price points">
+            <div class="price-point"><span>10 years ago · project-reported</span><strong>₹1,500 / sq.yd</strong></div>
+            <span class="price-arrow" aria-hidden="true">→</span>
+            <div class="price-point"><span>Current figure in project materials</span><strong>₹35,000+ / sq.yd</strong></div>
+          </div>
+          <p class="price-note">These are project-provided reference figures, not an independent valuation. Rates vary by plot and date; past prices do not guarantee future appreciation. Please verify with transaction records and a current written quote.</p>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="scenario">
+        <div class="wrap calculator">
+          <div class="calculator-copy">
+            <p class="eyebrow">A simple planning tool</p>
+            <h2>Try your own price scenario.</h2>
+            <p>Enter a starting value and choose a hypothetical annual change. This is a math illustration—not an appraisal, a forecast or a promise of returns.</p>
+          </div>
+          <div class="calculator-form" aria-label="Illustrative investment scenario calculator">
+            <div class="field">
+              <label for="plot-area">Plot area (sq.yd)</label>
+              <input id="plot-area" type="number" min="1" max="100000" value="300" inputmode="numeric" />
+            </div>
+            <div class="field">
+              <label for="price-per-yard">Starting price per sq.yd (₹)</label>
+              <input id="price-per-yard" type="number" min="1" max="100000000" placeholder="Enter a price" inputmode="decimal" />
+            </div>
+            <div class="field field--wide">
+              <label for="annual-change">Hypothetical annual change: <span id="change-value">8%</span></label>
+              <input id="annual-change" type="range" min="-10" max="25" step="1" value="8" />
+              <div class="range-row"><span>−10%</span><span>Example assumption only</span><span>25%</span></div>
+            </div>
+            <div class="field">
+              <label for="scenario-years">Time period (years)</label>
+              <select id="scenario-years">
+                <option value="3">3 years</option>
+                <option value="5" selected>5 years</option>
+                <option value="10">10 years</option>
+              </select>
+            </div>
+            <div class="scenario-output" aria-live="polite">
+              <strong id="scenario-result">Add a starting price</strong>
+              <p id="scenario-detail">Your selected assumptions will appear here.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="location">
+        <div class="wrap">
+          <div class="section-intro">
+            <p class="eyebrow">Around Vanasthali Hills</p>
+            <h2>See the neighbourhood, not just a pin.</h2>
+            <p>Explore nearby everyday essentials and open each place in Google Maps. Distances are approximate straight-line estimates, not driving times.</p>
+          </div>
+          <div class="location-layout">
+            <div>
+              <div class="map-shell">
+                <div id="map-message" class="map-message" role="status">Loading the Vanasthali Hills map…</div>
+                <div id="map" class="map-canvas" aria-label="Interactive map showing Vanasthali Hills and nearby places" hidden></div>
+              </div>
+              <p class="map-caption" id="location-checked">Google Maps map data and attribution remain visible on the map.</p>
+              <div class="map-legend" aria-label="Map legend">
+                <span class="legend-item"><span class="legend-dot legend-dot--site"></span>Vanasthali Hills</span>
+                <span class="legend-item"><span class="legend-dot"></span>Nearby place</span>
+              </div>
+            </div>
+            <div class="places-panel">
+              <p class="location-copy">Choose a category to see a small, verified set of nearby places. Select a row to focus its map marker.</p>
+              <div class="place-tabs" id="place-tabs" role="tablist" aria-label="Nearby places categories"></div>
+              <div class="places-list" id="places-list" aria-live="polite">
+                <p class="places-state">Checking nearby places…</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="future-homes">
+        <div class="wrap concept-layout">
+          <div>
+            <img class="concept-image" src="/vanasthali-villas-concept.webp" alt="Illustrative concept image of low-rise villas in a landscaped residential lane" loading="lazy" />
+            <p class="image-note">Illustrative concept only — not an approved plan or a photograph of completed homes.</p>
+          </div>
+          <div class="concept-copy">
+            <p class="eyebrow">Think beyond the plot</p>
+            <h2>Planning for a home of your own?</h2>
+            <p>Ask what is planned, what is approved, and what support may be available before making assumptions about future construction.</p>
+            <ul class="concept-list">
+              <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Confirm the plot’s permitted use and applicable layout approvals.</span></li>
+              <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Ask for construction support details and written scope before engaging.</span></li>
+              <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Review costs, approvals and timelines independently.</span></li>
+            </ul>
+            <a class="button" href="#inquiry" data-intent="general">Ask about future plans</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="story">
+        <div class="wrap">
+          <div class="section-intro">
+            <p class="eyebrow">A buyer story</p>
+            <h2>Every investment has its own details.</h2>
+          </div>
+          <div class="story-line">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <div>
+              <blockquote>Bought 300 sq.yd for ₹4.5 Lakhs in 2014. Now worth ₹1 Cr+. Best decision of my life.</blockquote>
+              <p>Text-only story provided for this project. Individual figures should be supported by records; outcomes vary and are not a guarantee.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="trust">
+        <div class="wrap">
+          <div class="section-intro">
+            <p class="eyebrow">Before you decide</p>
+            <h2>Check the details that matter.</h2>
+            <p>We won’t substitute a badge for due diligence. Ask for the documents that apply to the specific plot and have them reviewed independently.</p>
+          </div>
+          <div class="trust-grid">
+            <article class="trust-item"><h3>Title and ownership</h3><p>Confirm the chain of title, ownership and any encumbrances with a qualified professional.</p></article>
+            <article class="trust-item"><h3>Layout and approvals</h3><p>Review the approved layout, survey details and permissions relevant to the plot.</p></article>
+            <article class="trust-item"><h3>Registration costs</h3><p>Ask for a current written price and a clear breakdown of taxes, fees and registration charges.</p></article>
+            <article class="trust-item"><h3>Visit and verify</h3><p>Check site access, boundaries and location in person before making a decision.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--forest" id="inquiry">
+        <div class="wrap inquiry-layout">
+          <div class="inquiry-copy">
+            <p class="eyebrow">Start a conversation</p>
+            <h2>Tell us what you’re looking for.</h2>
+            <p>Send an enquiry to buy or sell a plot. Your form will be saved securely so the team can follow up. WhatsApp updates are optional and have separate choices.</p>
+            <div class="contact-detail">
+              <a class="button button--gold" href="https://wa.me/919701740375?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Vanasthali%20Hills." target="_blank" rel="noopener noreferrer">Open WhatsApp</a>
+              <a class="button button--outline" href="tel:+919701740375">Call +91 97017 40375</a>
+            </div>
+          </div>
+          <form class="inquiry-form" id="lead-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="full-name">Your name</label>
+                <input id="full-name" name="fullName" type="text" autocomplete="name" minlength="1" maxlength="100" required />
+              </div>
+              <div class="field">
+                <label for="phone-number">Phone number</label>
+                <input id="phone-number" name="phone" type="tel" autocomplete="tel" inputmode="tel" minlength="8" maxlength="24" placeholder="+91 98765 43210" required />
+              </div>
+              <div class="field">
+                <label for="email">Email <span>(optional)</span></label>
+                <input id="email" name="email" type="email" autocomplete="email" maxlength="254" />
+              </div>
+              <div class="field">
+                <label for="inquiry-type">I’m interested in</label>
+                <select id="inquiry-type" name="inquiryType" required>
+                  <option value="general">Exploring the area</option>
+                  <option value="buy">Buying a plot</option>
+                  <option value="sell">Selling my plot</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="plot-size">Plot area in sq.yd <span>(optional)</span></label>
+                <input id="plot-size" name="plotSizeSqYards" type="number" min="1" max="100000" inputmode="numeric" />
+              </div>
+              <div class="field">
+                <label for="visit-date">Preferred visit date <span>(optional)</span></label>
+                <input id="visit-date" name="preferredVisitDate" type="date" />
+              </div>
+            </div>
+            <div class="consent-list" aria-label="Optional WhatsApp preferences">
+              <label class="consent-option"><input id="monthly-opt-in" name="monthlyUpdatesOptIn" type="checkbox" /><span>Yes, send me project updates on WhatsApp, no more than once a month.</span></label>
+              <label class="consent-option"><input id="festival-opt-in" name="festivalGreetingsOptIn" type="checkbox" /><span>Yes, I’d also like occasional festival greetings. These may arrive in addition to the monthly update.</span></label>
+              <p class="consent-note">Both choices are optional and separate. You can withdraw consent by contacting us on WhatsApp.</p>
+            </div>
+            <label class="honeypot" aria-hidden="true">Leave this field empty<input id="website" name="website" tabindex="-1" autocomplete="off" /></label>
+            <button class="button button--gold" id="submit-button" type="submit">Send my enquiry</button>
+            <p class="privacy-note">We use your details to respond to this enquiry. WhatsApp updates are sent only when you choose them.</p>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <div class="success-actions" id="success-actions" hidden>
+              <a class="button button--small" id="continue-whatsapp" href="https://wa.me/919701740375" target="_blank" rel="noopener noreferrer">Continue in WhatsApp</a>
+              <span class="privacy-note">WhatsApp opens a draft. Tap Send there to message us.</span>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="wrap">
+          <div class="section-intro">
+            <p class="eyebrow">Common questions</p>
+            <h2>Good decisions start with clear answers.</h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item"><summary>Does the calculator predict a guaranteed return?</summary><p>No. It uses only the assumptions you enter and is for illustration. Land values can rise or fall; it is not an appraisal or financial advice.</p></details>
+            <details class="faq-item"><summary>Are the nearby distances driving times?</summary><p>No. The nearby-place list shows approximate straight-line distances from the project pin. Travel routes and times vary by route and traffic.</p></details>
+            <details class="faq-item"><summary>How do I confirm legal details for a plot?</summary><p>Ask for the plot-specific title, layout and permission documents, then have them reviewed by your own qualified legal professional.</p></details>
+            <details class="faq-item"><summary>Will I get WhatsApp updates if I submit the form?</summary><p>No, not automatically. Monthly updates and festival greetings each have a separate optional checkbox. You can leave both unchecked and still send an enquiry.</p></details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-inner">
+          <div>
+            <a class="brand" href="#top" aria-label="Vanasthali Hills home">
+              <span class="brand-mark" aria-hidden="true">VH</span>
+              <span class="brand-copy"><strong style="color:var(--white)">Vanasthali Hills</strong><span style="color:#d3ded7">Near Nagole · Hyderabad</span></span>
+            </a>
+            <p class="footer-copy" style="margin-top:16px">Buying and selling enquiries for residential plots at Vanasthali Hills. Verify all prices, approvals and availability directly before making a decision.</p>
+          </div>
+          <div class="footer-links">
+            <a href="tel:+919701740375">Call +91 97017 40375</a>
+            <a href="https://wa.me/919701740375?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Vanasthali%20Hills." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a href="#location">Nearby places</a>
+          </div>
+        </div>
+        <p class="copyright">© <span id="current-year"></span> Vanasthali Hills. Project details and map listings may change. Illustrations are conceptual; confirm all property information independently.</p>
+      </div>
+    </footer>
+
+    <div class="floating-contact" aria-label="Quick contact">
+      <a href="https://wa.me/919701740375?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Vanasthali%20Hills." target="_blank" rel="noopener noreferrer" aria-label="Message Vanasthali Hills on WhatsApp" title="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L3 20l1.1-4.9a8.4 8.4 0 1 1 16.4-3.5Z"/><path d="M8.5 8.4c.3-.6.7-.6 1-.6h.4c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .6l-.5.6c-.2.2-.2.4-.1.6.4.7 1 1.4 1.7 1.8.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1-.6 1.3-.5.5-1.1.7-1.8.6-1-.1-2.2-.7-3.5-1.8-1-.9-1.8-2.1-2-3.1-.2-.9.1-1.7.5-2.3Z"/></svg>
+      </a>
+      <a href="tel:+919701740375" aria-label="Call +91 97017 40375" title="Call">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.7a15 15 0 0 0 5.8 5.8L16 13l5 2v4c0 1.1-.9 2-2 2A17 17 0 0 1 3 5c0-1.1.9-2 2-2Z"/></svg>
+      </a>
     </div>
 
-    
+    <script type="module">
+      const businessNumber = '919701740375';
+      const siteDataUrl = '/site-data.json';
+      const placesDataUrl = '/nearby-places.json';
+      const supabaseUrl = import.meta.env['VITE_SUPABASE_URL'];
+      const supabaseKey = import.meta.env['VITE_SUPABASE_PUBLISHABLE_KEY'];
+      const mapsBrowserKey = import.meta.env['VITE_LOVABLE_CONNECTOR_GOOGLE_MAPS_BROWSER_KEY'];
+      const mapsTrackingId = import.meta.env['VITE_LOVABLE_CONNECTOR_GOOGLE_MAPS_TRACKING_ID'];
+      const categories = [
+        { id: 'hospital', label: 'Hospitals' },
+        { id: 'school', label: 'Schools' },
+        { id: 'shopping', label: 'Shopping & food' },
+        { id: 'transport', label: 'Metro & transport' },
+        { id: 'bank', label: 'Banks & ATMs' },
+        { id: 'leisure', label: 'Leisure' },
+      ];
+      let locationData = null;
+      let mapInstance = null;
+      let mapMarkers = [];
+      let activeCategory = 'hospital';
+      let infoWindow = null;
 
-    <!-- Toast Notification -->
-    <div id="toast" class="fixed top-4 right-4 z-50 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg transform translate-x-full transition-transform duration-300">
-        <div class="flex items-center space-x-2">
-            <i data-lucide="check-circle" class="w-5 h-5"></i>
-            <span id="toast-message">Message sent successfully!</span>
-        </div>
-    </div>
+      const whatsappLink = (message) => `https://wa.me/${businessNumber}?text=${encodeURIComponent(message)}`;
 
-    <script>
-        // Initialize Lucide icons
-        lucide.createIcons();
+      document.getElementById('current-year').textContent = String(new Date().getFullYear());
 
-        // Investment Calculator
-        function setInvestment(amount) {
-            document.getElementById('investment-amount').value = amount;
-            calculateReturns();
+      fetch(siteDataUrl)
+        .then((response) => response.ok ? response.json() : Promise.reject(new Error('Site information unavailable')))
+        .then((siteData) => {
+          const count = Number(siteData.availablePlots);
+          const countElement = document.getElementById('plot-count');
+          if (Number.isInteger(count) && count >= 0 && count < 10) {
+            countElement.textContent = String(count);
+          } else {
+            countElement.closest('.fact').innerHTML = '<strong>Ask for availability</strong><span>Confirm current inventory directly</span>';
+          }
+        })
+        .catch(() => {
+          const fact = document.getElementById('plot-count')?.closest('.fact');
+          if (fact) fact.innerHTML = '<strong>Ask for availability</strong><span>Confirm current inventory directly</span>';
+        });
+
+      const navToggle = document.querySelector('.nav-toggle');
+      const nav = document.getElementById('main-nav');
+      navToggle.addEventListener('click', () => {
+        const isOpen = nav.getAttribute('data-open') === 'true';
+        nav.setAttribute('data-open', String(!isOpen));
+        navToggle.setAttribute('aria-expanded', String(!isOpen));
+        navToggle.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
+      });
+      nav.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => {
+        nav.setAttribute('data-open', 'false');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.setAttribute('aria-label', 'Open navigation');
+      }));
+
+      document.querySelectorAll('[data-intent]').forEach((link) => link.addEventListener('click', () => {
+        document.getElementById('inquiry-type').value = link.dataset.intent;
+      }));
+
+      const areaInput = document.getElementById('plot-area');
+      const priceInput = document.getElementById('price-per-yard');
+      const annualInput = document.getElementById('annual-change');
+      const yearsInput = document.getElementById('scenario-years');
+      const scenarioResult = document.getElementById('scenario-result');
+      const scenarioDetail = document.getElementById('scenario-detail');
+      const formatRupees = (value) => `₹${Math.round(value).toLocaleString('en-IN')}`;
+      const updateScenario = () => {
+        const area = Number(areaInput.value);
+        const price = Number(priceInput.value);
+        const rate = Number(annualInput.value);
+        const years = Number(yearsInput.value);
+        document.getElementById('change-value').textContent = `${rate}%`;
+        if (!Number.isFinite(area) || area <= 0 || !Number.isFinite(price) || price <= 0 || !Number.isFinite(years)) {
+          scenarioResult.textContent = 'Add a starting price';
+          scenarioDetail.textContent = 'Enter a plot price to see a purely illustrative scenario.';
+          return;
+        }
+        const startingValue = area * price;
+        const futureValue = startingValue * Math.pow(1 + rate / 100, years);
+        scenarioResult.textContent = formatRupees(futureValue);
+        scenarioDetail.textContent = `${area.toLocaleString('en-IN')} sq.yd · starting value ${formatRupees(startingValue)} · ${rate}% assumed for ${years} years. Not a forecast.`;
+      };
+      [areaInput, priceInput, annualInput, yearsInput].forEach((input) => input.addEventListener('input', updateScenario));
+      updateScenario();
+
+      const form = document.getElementById('lead-form');
+      const formStatus = document.getElementById('form-status');
+      const submitButton = document.getElementById('submit-button');
+      const successActions = document.getElementById('success-actions');
+      const continueWhatsApp = document.getElementById('continue-whatsapp');
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        successActions.hidden = true;
+        formStatus.textContent = '';
+        formStatus.removeAttribute('data-state');
+
+        if (!form.reportValidity()) return;
+        const fullName = document.getElementById('full-name').value.trim();
+        const phone = document.getElementById('phone-number').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const digits = phone.replace(/\D/g, '');
+        if (!/^[+\d\s().-]+$/.test(phone) || digits.length < 8 || digits.length > 15) {
+          formStatus.dataset.state = 'error';
+          formStatus.textContent = 'Enter a phone number with 8 to 15 digits.';
+          document.getElementById('phone-number').focus();
+          return;
+        }
+        if (!fullName || fullName.length > 100 || (email && email.length > 254)) {
+          formStatus.dataset.state = 'error';
+          formStatus.textContent = 'Check your name and email, then try again.';
+          return;
+        }
+        if (!supabaseUrl || !supabaseKey) {
+          formStatus.dataset.state = 'error';
+          formStatus.textContent = 'The secure form is not configured yet. Please contact us on WhatsApp.';
+          return;
         }
 
-        function setYears(years) {
-            document.getElementById('investment-years').value = years;
-            calculateReturns();
-        }
-
-        function calculateReturns() {
-            const investment = parseInt(document.getElementById('investment-amount').value) || 500000;
-            const years = parseInt(document.getElementById('investment-years').value) || 5;
-            const annualGrowthRate = 0.25; // 25% annual ROI
-            
-            const futureValue = investment * Math.pow(1 + annualGrowthRate, years);
-            const totalReturns = futureValue - investment;
-            const roiPercentage = ((futureValue - investment) / investment) * 100;
-
-            document.getElementById('initial-investment').textContent = '₹' + investment.toLocaleString();
-            document.getElementById('future-value').textContent = '₹' + Math.round(futureValue).toLocaleString();
-            document.getElementById('total-returns').textContent = '+₹' + Math.round(totalReturns).toLocaleString();
-            document.getElementById('roi-percentage').textContent = Math.round(roiPercentage) + '%';
-            document.getElementById('years-display').textContent = years;
-        }
-
-        // Infrastructure tabs
-        const infrastructureData = {
-            hospitals: [
-                "Kamineni Hospital - 12 min",
-                "Sai Bhavani Hospital - 15 min",
-                "Sanjeevani Hospital - 18 min",
-                "ESIC Super Speciality Hospital - 20 min",
-                "Maxcure Hospitals - 22 min",
-                "Continental Hospitals - 25 min",
-                "Apollo Hospitals - 28 min",
-                "NIMS Hospital - 30 min",
-                "Yashoda Hospitals - 32 min",
-                "Rainbow Hospitals - 35 min"
-            ],
-            schools: [
-                "Johnson Grammar School - 10 min",
-                "Oakridge International - 15 min",
-                "Bhashyam Public School - 12 min",
-                "Delhi Public School - 18 min",
-                "Siva Sivani Public School - 20 min",
-                "Chirec International School - 22 min",
-                "Narayana Schools - 14 min",
-                "Sancta Maria International School - 25 min",
-                "Meridian School - 20 min",
-                "Montessori House of Children - 16 min"
-            ],
-            shopping: [
-                "Swagath Grand Mall - 15 min",
-                "BVK Multiplex - 18 min",
-                "Uppal Shopping Complex - 20 min",
-                "Galleria Mall - 25 min",
-                "Forum Sujana Mall - 30 min",
-                "Raghavendra Shopping Mall - 12 min",
-                "Central Mall - 22 min",
-                "Big Bazaar Uppal - 18 min",
-                "Reliance Digital - 16 min",
-                "Spencer's Hyper - 20 min"
-            ],
-            transport: [
-                "Nagole Metro Station - 10 min",
-                "Uppal Metro Station - 15 min",
-                "LB Nagar Bus Station - 20 min",
-                "Secunderabad Railway Station - 45 min",
-                "Hyderabad Airport - 45 min",
-                "Outer Ring Road - 15 min",
-                "Kamineni Hospital Metro - 12 min",
-                "Stadium Metro Station - 18 min",
-                "MGBS Bus Terminal - 40 min",
-                "Warangal Highway Access - 20 min"
-            ],
-            entertainment: [
-                "Ramoji Film City - 35 min",
-                "Wonderla Amusement Park - 40 min",
-                "Ocean Park Water World - 25 min",
-                "PVR Cinemas Uppal - 20 min",
-                "Inox Movies - 22 min",
-                "Snow World - 35 min",
-                "Hyderabad Golf Club - 30 min",
-                "Hussain Sagar Lake - 35 min",
-                "Lumbini Park - 40 min",
-                "Nehru Zoological Park - 30 min"
-            ],
-            banking: [
-                "SBI Branch Nagole - 12 min",
-                "HDFC Bank - 10 min",
-                "ICICI Bank - 15 min",
-                "Axis Bank - 18 min",
-                "Canara Bank - 14 min",
-                "Indian Bank - 16 min",
-                "Union Bank - 18 min",
-                "Bank of Baroda - 20 min",
-                "Punjab National Bank - 22 min",
-                "Kotak Mahindra Bank - 15 min"
-            ]
+        const plotSizeText = document.getElementById('plot-size').value;
+        const payload = {
+          fullName,
+          phone,
+          email,
+          inquiryType: document.getElementById('inquiry-type').value,
+          plotSizeSqYards: plotSizeText ? Number(plotSizeText) : null,
+          preferredVisitDate: document.getElementById('visit-date').value || null,
+          monthlyUpdatesOptIn: document.getElementById('monthly-opt-in').checked,
+          festivalGreetingsOptIn: document.getElementById('festival-opt-in').checked,
+          website: document.getElementById('website').value,
         };
-
-        function showTab(category) {
-            // Update tab buttons
-            document.querySelectorAll('[id^="tab-"]').forEach(btn => {
-                btn.className = 'px-6 py-3 rounded-full font-medium transition-all duration-300 bg-gray-100 text-gray-700 hover:bg-gray-200';
-            });
-            document.getElementById('tab-' + category).className = 'px-6 py-3 rounded-full font-medium transition-all duration-300 bg-green-600 text-white shadow-lg';
-
-            // Update content
-            const content = document.getElementById('infrastructure-content');
-            content.innerHTML = '';
-            
-            infrastructureData[category].forEach((item, index) => {
-                const div = document.createElement('div');
-                div.className = 'flex items-center space-x-4 p-4 bg-green-50 rounded-lg';
-                div.innerHTML = `
-                    <div class="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">
-                        ${index + 1}
-                    </div>
-                    <p class="text-gray-800 font-medium">${item}</p>
-                `;
-                content.appendChild(div);
-            });
+        submitButton.disabled = true;
+        submitButton.textContent = 'Saving your enquiry…';
+        try {
+          const response = await fetch(`${supabaseUrl.replace(/\/$/, '')}/functions/v1/submit-lead`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', apikey: supabaseKey },
+            body: JSON.stringify(payload),
+          });
+          const responseBody = await response.json().catch(() => ({}));
+          if (!response.ok || responseBody.ok !== true) throw new Error(responseBody.error || 'Unable to save inquiry');
+          formStatus.dataset.state = 'success';
+          formStatus.textContent = 'Your enquiry was saved securely. WhatsApp has not been sent.';
+          const intentText = payload.inquiryType === 'sell' ? 'I would like to discuss selling my plot' : payload.inquiryType === 'buy' ? 'I would like to ask about buying a plot' : 'I would like to ask about Vanasthali Hills';
+          continueWhatsApp.href = whatsappLink(`Hi, ${intentText} at Vanasthali Hills. My name is ${fullName}.`);
+          successActions.hidden = false;
+          form.reset();
+        } catch (_error) {
+          formStatus.dataset.state = 'error';
+          formStatus.textContent = 'We could not save your enquiry. Please retry, or contact us directly on WhatsApp.';
+        } finally {
+          submitButton.disabled = false;
+          submitButton.textContent = 'Send my enquiry';
         }
+      });
 
-        // Countdown Timer
-        function updateCountdown() {
-            const targetDate = new Date();
-            targetDate.setDate(targetDate.getDate() + 7);
-            targetDate.setHours(23, 59, 59, 999);
+      const placesList = document.getElementById('places-list');
+      const placeTabs = document.getElementById('place-tabs');
+      const mapMessage = document.getElementById('map-message');
+      const mapElement = document.getElementById('map');
 
-            const now = new Date().getTime();
-            const distance = targetDate.getTime() - now;
+      function haversineDistanceKm(a, b) {
+        const rad = (degrees) => degrees * Math.PI / 180;
+        const latitudeDelta = rad(b.latitude - a.latitude);
+        const longitudeDelta = rad(b.longitude - a.longitude);
+        const value = Math.sin(latitudeDelta / 2) ** 2 + Math.cos(rad(a.latitude)) * Math.cos(rad(b.latitude)) * Math.sin(longitudeDelta / 2) ** 2;
+        return 6371 * 2 * Math.atan2(Math.sqrt(value), Math.sqrt(1 - value));
+      }
 
-            if (distance > 0) {
-                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+      function setPlacesMessage(text) {
+        placesList.replaceChildren();
+        const message = document.createElement('p');
+        message.className = 'places-state';
+        message.textContent = text;
+        placesList.append(message);
+      }
 
-                document.getElementById('days').textContent = days.toString().padStart(2, '0');
-                document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
-                document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
-                document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
-            }
-        }
+      function setMapMessage(text) {
+        mapMessage.hidden = false;
+        mapElement.hidden = true;
+        mapMessage.textContent = text;
+      }
 
-        // Testimonial Carousel
-        const testimonials = [
-            {
-                name: "Rajesh Kumar",
-                investment: "₹4.5 Lakhs in 2014",
-                currentValue: "₹1.2 Cr",
-                quote: "Bought 300 sq.yd for ₹4.5 Lakhs in 2014. Now worth ₹1.2 Cr+. Best investment decision of my life.",
-                roi: "2400% Returns"
-            },
-            {
-                name: "Priya Sharma",
-                investment: "₹8 Lakhs in 2016",
-                currentValue: "₹45 Lakhs",
-                quote: "The location is perfect - surrounded by nature yet well-connected. My plot value has increased 5x in just 8 years.",
-                roi: "500% Returns"
-            },
-            {
-                name: "Vikram Reddy",
-                investment: "₹12 Lakhs in 2018",
-                currentValue: "₹28 Lakhs",
-                quote: "Clean title, legal clarity, and amazing appreciation. Building my villa here next year. Highly recommended!",
-                roi: "233% Returns"
-            }
-        ];
-
-        let currentTestimonial = 0;
-
-        function showTestimonial(index) {
-            const testimonial = testimonials[index];
-            const content = document.getElementById('testimonial-content');
-            
-            content.innerHTML = `
-                <div class="mb-8">
-                    <div class="w-20 h-20 bg-green-100 rounded-full mx-auto mb-4 flex items-center justify-center">
-                        <span class="text-2xl font-bold text-green-600">${testimonial.name.charAt(0)}</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-900">${testimonial.name}</h3>
-                    <p class="text-green-600 font-medium">${testimonial.roi}</p>
-                </div>
-                
-                <blockquote class="text-xl text-gray-700 italic mb-8 leading-relaxed">
-                    "${testimonial.quote}"
-                </blockquote>
-                
-                <div class="grid md:grid-cols-2 gap-6 mb-8">
-                    <div class="bg-red-50 rounded-lg p-4">
-                        <div class="text-sm text-gray-600 mb-1">Initial Investment</div>
-                        <div class="text-2xl font-bold text-red-600">${testimonial.investment}</div>
-                    </div>
-                    <div class="bg-green-50 rounded-lg p-4">
-                        <div class="text-sm text-gray-600 mb-1">Current Value</div>
-                        <div class="text-2xl font-bold text-green-600">${testimonial.currentValue}</div>
-                    </div>
-                </div>
-                
-                <div class="flex justify-center space-x-4">
-                    <button onclick="previousTestimonial()" class="px-4 py-2 border border-gray-300 rounded hover:bg-gray-50">
-                        ← Previous
-                    </button>
-                    <div class="flex space-x-2 items-center">
-                        ${testimonials.map((_, i) => `
-                            <div class="w-3 h-3 rounded-full ${i === index ? 'bg-green-600' : 'bg-gray-300'}"></div>
-                        `).join('')}
-                    </div>
-                    <button onclick="nextTestimonial()" class="px-4 py-2 border border-gray-300 rounded hover:bg-gray-50">
-                        Next →
-                    </button>
-                </div>
-            `;
-        }
-
-        function nextTestimonial() {
-            currentTestimonial = (currentTestimonial + 1) % testimonials.length;
-            showTestimonial(currentTestimonial);
-        }
-
-        function previousTestimonial() {
-            currentTestimonial = (currentTestimonial - 1 + testimonials.length) % testimonials.length;
-            showTestimonial(currentTestimonial);
-        }
-
-        // Lead Capture Form
-        function showToast(message) {
-            const toast = document.getElementById('toast');
-            const toastMessage = document.getElementById('toast-message');
-            
-            toastMessage.textContent = message;
-            toast.style.transform = 'translateX(0)';
-            
-            setTimeout(() => {
-                toast.style.transform = 'translateX(100%)';
-            }, 3000);
-        }
-
-        document.getElementById('lead-form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            const formData = {
-                name: document.getElementById('full-name').value,
-                phone: document.getElementById('phone-number').value,
-                email: document.getElementById('email').value,
-                visitDate: document.getElementById('visit-date').value || 'Not specified'
-            };
-            
-            const message = `New Lead from Vanasthali Hills Website:
-
-Name: ${formData.name}
-Phone: ${formData.phone}
-Email: ${formData.email}
-Preferred Visit Date: ${formData.visitDate}
-Timestamp: ${new Date().toLocaleString()}`;
-
-            const whatsappNumber = "919701740375";
-            const encodedMessage = encodeURIComponent(message);
-            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
-            
-            window.open(whatsappUrl, '_blank');
-            
-            showToast("Information Sent Successfully! Your details have been sent to our WhatsApp. Our investment advisor will contact you within 2 hours.");
-            
-            document.getElementById('lead-form').reset();
+      function addSiteMarker() {
+        const position = { lat: locationData.project.latitude, lng: locationData.project.longitude };
+        const marker = new google.maps.Marker({ map: mapInstance, position, title: 'Vanasthali Hills' });
+        mapMarkers.push(marker);
+        const siteContent = document.createElement('div');
+        const title = document.createElement('strong');
+        title.textContent = 'Vanasthali Hills';
+        const address = document.createElement('p');
+        address.textContent = locationData.project.address || 'Near Nagole, Hyderabad';
+        siteContent.append(title, address);
+        marker.addListener('click', () => {
+          infoWindow.setContent(siteContent);
+          infoWindow.open({ map: mapInstance, anchor: marker });
         });
+      }
 
-        // Floating buttons visibility
-        function toggleFloatingButtons() {
-            const buttons = document.getElementById('floating-buttons');
-            if (window.pageYOffset > 300) {
-                buttons.style.display = 'flex';
-            } else {
-                buttons.style.display = 'none';
-            }
-        }
-
-        // Plots counter
-        let plotsLeft = 8;
-        function updatePlotsCounter() {
-            if (plotsLeft > 5) {
-                plotsLeft = Math.max(plotsLeft - 1, 5);
-                document.getElementById('plots-left').textContent = plotsLeft;
-            }
-        }
-
-        // Initialize everything when page loads
-        document.addEventListener('DOMContentLoaded', function() {
-            // Initialize calculator
-            calculateReturns();
-            
-            // Initialize infrastructure with hospitals tab
-            showTab('hospitals');
-            
-            // Initialize countdown
-            updateCountdown();
-            setInterval(updateCountdown, 1000);
-            
-            // Initialize testimonials
-            showTestimonial(0);
-            
-            // Initialize activity feed
-            for (let i = 0; i < 5; i++) {
-                activities.push(generateActivity());
-            }
-            updateActivityFeed();
-            
-            // Start periodic updates
-            setInterval(addNewActivity, Math.random() * 7000 + 8000);
-            setInterval(updatePlotsCounter, 30000);
-            
-            // Event listeners
-            document.getElementById('investment-amount').addEventListener('input', calculateReturns);
-            document.getElementById('investment-years').addEventListener('input', calculateReturns);
-            window.addEventListener('scroll', toggleFloatingButtons);
-            
-            // Initialize Lucide icons
-            lucide.createIcons();
+      function renderMapMarkers() {
+        if (!mapInstance || !locationData) return;
+        mapMarkers.forEach((marker) => marker.setMap(null));
+        mapMarkers = [];
+        addSiteMarker();
+        const filtered = locationData.places.filter((place) => place.category === activeCategory);
+        filtered.forEach((place) => {
+          const marker = new google.maps.Marker({
+            map: mapInstance,
+            position: { lat: place.latitude, lng: place.longitude },
+            title: place.name,
+          });
+          mapMarkers.push(marker);
+          const content = document.createElement('div');
+          const title = document.createElement('strong');
+          title.textContent = place.name;
+          const address = document.createElement('p');
+          address.textContent = place.address || '';
+          content.append(title, address);
+          marker.addListener('click', () => {
+            infoWindow.setContent(content);
+            infoWindow.open({ map: mapInstance, anchor: marker });
+          });
         });
+      }
+
+      function renderPlaceRows() {
+        if (!locationData) return;
+        const places = locationData.places.filter((place) => place.category === activeCategory);
+        placesList.replaceChildren();
+        if (places.length === 0) {
+          setPlacesMessage('No verified listings are available in this category yet.');
+          return;
+        }
+        places.forEach((place) => {
+          const row = document.createElement('article');
+          row.className = 'place-row';
+          const details = document.createElement('div');
+          const title = document.createElement('h3');
+          title.textContent = place.name;
+          const address = document.createElement('p');
+          address.textContent = place.address || '';
+          details.append(title, address);
+          const actions = document.createElement('div');
+          actions.className = 'place-actions';
+          const distance = document.createElement('span');
+          distance.className = 'place-distance';
+          const distanceValue = haversineDistanceKm(locationData.project, place).toFixed(1);
+          distance.textContent = `${distanceValue} km*`;
+          const mapLink = document.createElement('a');
+          mapLink.className = 'place-link';
+          mapLink.href = place.mapsUri;
+          mapLink.target = '_blank';
+          mapLink.rel = 'noopener noreferrer';
+          mapLink.textContent = 'Open map';
+          actions.append(distance, mapLink);
+          row.append(details, actions);
+          row.addEventListener('click', (event) => {
+            if (event.target instanceof HTMLAnchorElement) return;
+            const marker = mapMarkers.find((item) => item.getTitle() === place.name);
+            if (marker) {
+              mapInstance.panTo(marker.getPosition());
+              mapInstance.setZoom(15);
+              google.maps.event.trigger(marker, 'click');
+            }
+          });
+          placesList.append(row);
+        });
+      }
+
+      function renderTabs() {
+        placeTabs.replaceChildren();
+        categories.forEach((category) => {
+          const button = document.createElement('button');
+          button.className = 'place-tab';
+          button.type = 'button';
+          button.setAttribute('role', 'tab');
+          button.setAttribute('aria-selected', String(category.id === activeCategory));
+          button.textContent = category.label;
+          button.addEventListener('click', () => {
+            activeCategory = category.id;
+            renderTabs();
+            renderPlaceRows();
+            renderMapMarkers();
+          });
+          placeTabs.append(button);
+        });
+      }
+
+      async function loadLocationData() {
+        const response = await fetch(placesDataUrl, { cache: 'no-store' });
+        if (!response.ok) throw new Error('Nearby places data is not available');
+        const data = await response.json();
+        if (!data.project || !Number.isFinite(data.project.latitude) || !Number.isFinite(data.project.longitude) || !Array.isArray(data.places)) {
+          throw new Error('Nearby places data is incomplete');
+        }
+        locationData = data;
+        const expiry = Date.parse(data.validUntil || '');
+        if (!Number.isFinite(expiry) || expiry < Date.now()) {
+          locationData.places = [];
+          document.getElementById('location-checked').textContent = 'Nearby place information is being refreshed. Contact us for current directions.';
+        } else {
+          document.getElementById('location-checked').textContent = `Nearby map details checked ${data.checkedOn || 'recently'}; distances are approximate and are not driving times.`;
+        }
+        renderTabs();
+        renderPlaceRows();
+      }
+
+      window.initMap = async function initMap() {
+        try {
+          if (!locationData) await loadLocationData();
+          mapMessage.hidden = true;
+          mapElement.hidden = false;
+          mapInstance = new google.maps.Map(mapElement, {
+            center: { lat: locationData.project.latitude, lng: locationData.project.longitude },
+            zoom: 13,
+            clickableIcons: false,
+            streetViewControl: false,
+            mapTypeControl: false,
+            fullscreenControl: true,
+            styles: [{ featureType: 'poi', stylers: [{ visibility: 'off' }] }],
+          });
+          infoWindow = new google.maps.InfoWindow();
+          renderMapMarkers();
+        } catch (_error) {
+          setMapMessage('The map is not available right now. Use the location links or contact us for directions.');
+        }
+      };
+
+      async function startMap() {
+        try {
+          await loadLocationData();
+        } catch (_error) {
+          setPlacesMessage('Nearby places are being checked. Contact us for current location details.');
+          setMapMessage('Map location is being confirmed.');
+          return;
+        }
+        if (!mapsBrowserKey || !mapsTrackingId) {
+          setMapMessage('Google Maps setup is not available on this host yet.');
+          return;
+        }
+        const script = document.createElement('script');
+        const params = new URLSearchParams({
+          key: mapsBrowserKey,
+          loading: 'async',
+          callback: 'initMap',
+          channel: mapsTrackingId,
+          language: 'en',
+          region: 'IN',
+        });
+        script.src = `https://maps.googleapis.com/maps/api/js?${params.toString()}`;
+        script.async = true;
+        script.onerror = () => setMapMessage('The map could not be loaded. Please use the location links or contact us.');
+        document.head.append(script);
+      }
+
+      startMap();
+
+      const visitDate = document.getElementById('visit-date');
+      visitDate.min = new Date().toISOString().slice(0, 10);
     </script>
-</body>
+  </body>
 </html>
