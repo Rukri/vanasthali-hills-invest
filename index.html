@@ -221,6 +221,7 @@
       .map-canvas { width: 100%; height: 520px; border-radius: var(--radius-small); background: var(--surface-strong); }
       .map-shell { position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-small); background: var(--surface); box-shadow: var(--shadow-soft); }
       .map-message { min-height: 520px; display: grid; place-items: center; padding: 24px; color: var(--muted); text-align: center; }
+      .map-message[hidden], .map-canvas[hidden] { display: none; }
       .map-caption { margin: 9px 0 0; color: var(--muted); font-size: 0.76rem; }
       .places-panel { min-width: 0; }
       .place-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
