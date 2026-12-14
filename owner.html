@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#173f32" />
+    <title>Owner enquiries | Vanasthali Hills</title>
+    <meta name="description" content="Private owner access to Vanasthali Hills enquiries." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="module" src="/src/owner.ts"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Back to Vanasthali Hills website">
+        <span class="brand-mark" aria-hidden="true">VH</span>
+        <span><strong>Vanasthali Hills</strong><small>Private enquiries</small></span>
+      </a>
+      <a class="back-link" href="/">View public website</a>
+    </header>
+
+    <main id="main">
+      <section class="status-view" id="loading-view" aria-live="polite">
+        <p class="eyebrow">PRIVATE OWNER ACCESS</p>
+        <h1>Checking your access…</h1>
+      </section>
+
+      <section class="auth-shell" id="auth-view" hidden aria-labelledby="auth-title">
+        <div class="auth-card">
+          <p class="eyebrow">PRIVATE OWNER ACCESS</p>
+          <h1 id="auth-title">Your enquiries, in one place.</h1>
+          <p class="intro">Use the approved owner email. We’ll send a secure sign-in link—no password needed.</p>
+          <form id="owner-login">
+            <label for="owner-email">Owner email</label>
+            <input id="owner-email" name="email" type="email" autocomplete="email" inputmode="email" required />
+            <button class="button button--gold" id="login-button" type="submit">Email me a sign-in link</button>
+            <p class="form-status" id="login-status" role="status" aria-live="polite"></p>
+          </form>
+          <p class="security-note">Only the approved owner can read enquiries. Other accounts cannot access this list.</p>
+        </div>
+      </section>
+
+      <section class="status-view" id="denied-view" hidden aria-labelledby="denied-title">
+        <p class="eyebrow">ACCESS NOT AVAILABLE</p>
+        <h1 id="denied-title">This account doesn’t have owner access.</h1>
+        <p id="denied-message">Sign out and use the approved owner email.</p>
+        <button class="button" id="denied-sign-out" type="button">Sign out</button>
+      </section>
+
+      <section class="enquiries" id="app-view" hidden aria-labelledby="enquiries-title">
+        <div class="enquiries-heading">
+          <div>
+            <p class="eyebrow">VANASTHALI HILLS · OWNER VIEW</p>
+            <h1 id="enquiries-title">Enquiries</h1>
+            <p>Newest first. Open a chat to reply manually from your personal WhatsApp.</p>
+          </div>
+          <div class="account-actions">
+            <button class="button button--light" id="refresh-button" type="button">Refresh</button>
+            <button class="button button--light" id="sign-out-button" type="button">Sign out</button>
+          </div>
+        </div>
+
+        <aside class="consent-reminder">
+          <strong>Manual follow-up only.</strong>
+          Reply to every enquiry personally. Send sale opportunities or festival greetings only when that person’s matching opt-in is shown. Nothing is sent automatically.
+        </aside>
+
+        <div class="toolbar">
+          <label for="lead-filter">Show enquiries</label>
+          <select id="lead-filter">
+            <option value="all">All enquiries</option>
+            <option value="buy">Buyers</option>
+            <option value="sell">Sellers</option>
+            <option value="sale">Sale updates opted in</option>
+            <option value="festival">Festival greetings opted in</option>
+          </select>
+          <p id="lead-count" aria-live="polite"></p>
+        </div>
+        <div class="lead-list" id="lead-list"></div>
+      </section>
+    </main>
+  </body>
+</html>

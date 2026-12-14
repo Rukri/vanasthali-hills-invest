@@ -623,9 +623,9 @@
               </div>
             </div>
             <div class="consent-list" aria-label="Optional WhatsApp preferences">
-              <label class="consent-option"><input id="monthly-opt-in" name="monthlyUpdatesOptIn" type="checkbox" /><span>Yes, send me project updates on WhatsApp, no more than once a month.</span></label>
-              <label class="consent-option"><input id="festival-opt-in" name="festivalGreetingsOptIn" type="checkbox" /><span>Yes, I’d also like occasional festival greetings. These may arrive in addition to the monthly update.</span></label>
-              <p class="consent-note">Both choices are optional and separate. You can withdraw consent by contacting us on WhatsApp.</p>
+              <label class="consent-option"><input id="sale-opt-in" name="saleUpdatesOptIn" type="checkbox" /><span>Yes, contact me on WhatsApp when a plot or resale opportunity matches my interest.</span></label>
+              <label class="consent-option"><input id="festival-opt-in" name="festivalGreetingsOptIn" type="checkbox" /><span>Yes, I’d also like occasional festival greetings on WhatsApp.</span></label>
+              <p class="consent-note">Both choices are optional and separate. No sale updates or greetings unless you select them. Withdraw consent anytime on WhatsApp.</p>
             </div>
             <label class="honeypot" aria-hidden="true">Leave this field empty<input id="website" name="website" tabindex="-1" autocomplete="off" /></label>
             <button class="button button--gold" id="submit-button" type="submit">Send my enquiry</button>
@@ -649,7 +649,7 @@
             <details class="faq-item"><summary>Does the calculator predict a guaranteed return?</summary><p>No. It uses only the assumptions you enter and is for illustration. Land values can rise or fall; it is not an appraisal or financial advice.</p></details>
             <details class="faq-item"><summary>Are the nearby distances driving times?</summary><p>No. The nearby-place list shows approximate straight-line distances from the project pin. Travel routes and times vary by route and traffic.</p></details>
             <details class="faq-item"><summary>How do I confirm legal details for a plot?</summary><p>Ask for the plot-specific title, layout and permission documents, then have them reviewed by your own qualified legal professional.</p></details>
-            <details class="faq-item"><summary>Will I get WhatsApp updates if I submit the form?</summary><p>No, not automatically. Monthly updates and festival greetings each have a separate optional checkbox. You can leave both unchecked and still send an enquiry.</p></details>
+            <details class="faq-item"><summary>Will I get WhatsApp updates if I submit the form?</summary><p>No, not automatically. Sale opportunities and festival greetings each have a separate optional checkbox. The owner messages you personally only for your enquiry and the updates you choose.</p></details>
           </div>
         </div>
       </section>
@@ -668,6 +668,7 @@
           <div class="footer-links">
             <a href="https://wa.me/919701740375?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Vanasthali%20Hills." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
             <a href="#location">Nearby places</a>
+            <a href="/owner.html">Owner sign-in</a>
           </div>
         </div>
         <p class="copyright">© <span id="current-year"></span> Vanasthali Hills. Project details and map listings may change. Illustrations are conceptual; confirm all property information independently.</p>
@@ -809,7 +810,7 @@
           inquiryType: document.getElementById('inquiry-type').value,
           plotSizeSqYards: plotSizeText ? Number(plotSizeText) : null,
           preferredVisitDate: document.getElementById('visit-date').value || null,
-          monthlyUpdatesOptIn: document.getElementById('monthly-opt-in').checked,
+          saleUpdatesOptIn: document.getElementById('sale-opt-in').checked,
           festivalGreetingsOptIn: document.getElementById('festival-opt-in').checked,
           website: document.getElementById('website').value,
         };

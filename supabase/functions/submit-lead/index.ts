@@ -1,5 +1,6 @@
 import { createClient } from 'npm:@supabase/supabase-js@2';
 import { corsHeaders } from 'npm:@supabase/supabase-js@2/cors';
+import { notifyOwner } from 'npm:@lovable.dev/email-js@0.12.0';
 import { leadSubmissionSchema } from '../_shared/lead-validation.ts';
 
 const jsonHeaders = { ...corsHeaders, 'Content-Type': 'application/json' };

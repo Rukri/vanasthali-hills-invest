@@ -24,7 +24,7 @@ export const leadSubmissionSchema = z.object({
   inquiryType: z.enum(['buy', 'sell', 'general']),
   plotSizeSqYards: z.number().int().min(1).max(100000).nullable().optional(),
   preferredVisitDate: z.union([visitDateSchema, z.literal('')]).nullable().optional(),
-  monthlyUpdatesOptIn: z.boolean().default(false),
+  saleUpdatesOptIn: z.boolean().default(false),
   festivalGreetingsOptIn: z.boolean().default(false),
   website: z.string().max(200).optional(),
 });

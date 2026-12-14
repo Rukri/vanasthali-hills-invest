@@ -8,6 +8,13 @@
       "when": 1796043863044,
       "tag": "0000_create_private_lead_submissions",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797259328891,
+      "tag": "0001_add_owner_access_and_sale_update_consent",
+      "breakpoints": true
     }
   ]
 }
