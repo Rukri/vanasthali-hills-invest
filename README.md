@@ -62,7 +62,20 @@ This project is built with:
 
 ## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/c545ba45-4413-4222-8280-06eec2feb79d) and click on Share -> Publish.
+The public brochure is static HTML/CSS/JavaScript in `index.html`. Vite prepares it for deployment; no application server is required to serve the resulting `dist` directory. Enquiry saving calls Lovable Cloud separately; no visitor-facing AI model is used.
+
+### Vercel
+
+Import the connected GitHub repository into Vercel. `vercel.json` selects Vite, `npm run build`, and the `dist` output directory. Deploy the current `main` branch as Production; a successful preview deployment alone does not update the live custom domain.
+
+Set these public build-time variables in Vercel before deploying:
+
+- `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` for the existing Lovable Cloud enquiry function. Use the project's existing public connection values; never add a service-role key.
+- `VITE_LOVABLE_CONNECTOR_GOOGLE_MAPS_BROWSER_KEY` and `VITE_LOVABLE_CONNECTOR_GOOGLE_MAPS_TRACKING_ID` for the map. The browser key must authorize the Vercel and custom-domain hostnames. The Lovable-managed preview key is restricted to Lovable hostnames and is not portable to Vercel.
+
+Vercel's free Hobby plan is restricted to personal or non-commercial use. This commercial property website needs an appropriate hosting plan; see https://vercel.com/legal/terms. Cloud storage, Google Maps and automated WhatsApp messaging have separate service requirements and are not made free by static hosting. Automated WhatsApp sending is not connected.
+
+After deploying, check the map and send a test enquiry on the actual live domain. The Vercel deployment and live map are not verified by local browser checks.
 
 ## Can I connect a custom domain to my Lovable project?
 
