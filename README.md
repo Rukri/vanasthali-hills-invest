@@ -62,7 +62,7 @@ This project is built with:
 
 ## How can I deploy this project?
 
-The public brochure is static HTML/CSS/JavaScript in `index.html`. Vite prepares it for deployment; no application server is required to serve the resulting `dist` directory. Enquiry saving calls Lovable Cloud separately; no visitor-facing AI model is used.
+The public brochure is static HTML/CSS/JavaScript in `index.html`. Vite prepares it for deployment; no application server is required to serve the resulting `dist` directory. Enquiries open a prefilled personal WhatsApp chat only. Visitors must tap Send in WhatsApp. No email, sign-in, enquiry storage or visitor-facing AI is used.
 
 ### Vercel
 
@@ -70,12 +70,11 @@ Import the connected GitHub repository into Vercel. `vercel.json` selects Vite, 
 
 Set these public build-time variables in Vercel before deploying:
 
-- `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` for the existing Lovable Cloud enquiry function. Use the project's existing public connection values; never add a service-role key.
 - `VITE_LOVABLE_CONNECTOR_GOOGLE_MAPS_BROWSER_KEY` and `VITE_LOVABLE_CONNECTOR_GOOGLE_MAPS_TRACKING_ID` for the map. The browser key must authorize the Vercel and custom-domain hostnames. The Lovable-managed preview key is restricted to Lovable hostnames and is not portable to Vercel.
 
 Vercel's free Hobby plan is restricted to personal or non-commercial use. This commercial property website needs an appropriate hosting plan; see https://vercel.com/legal/terms. Cloud storage and Google Maps have separate service requirements and are not made free by static hosting. WhatsApp follow-up is manual from the owner's personal account; no Business connection or automated sending is required.
 
-The separate static `owner.html` page uses email-link sign-in. Only the approved owner's server-assigned role can read enquiries. The owner must open the link in their email to verify sign-in; external hosting must permit that same-origin redirect. Sale opportunities and festival greetings have separate opt-ins. Enquiry alerts use Lovable's owner notification, which goes to the project owner's Lovable sign-in address rather than a configurable recipient.
+The enquiry form includes all entered details and the separate optional sale-update and festival-greeting choices in the WhatsApp draft. No automatic messages or email alerts are sent. The former enquiry function and owner page have been removed; existing Cloud records are not erased by this change.
 
 After deploying, check the map and send a test enquiry on the actual live domain. The Vercel deployment and live map are not verified by local browser checks.
 

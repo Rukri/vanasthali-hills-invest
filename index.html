@@ -602,10 +602,6 @@
                 <input id="phone-number" name="phone" type="tel" autocomplete="tel" inputmode="tel" minlength="8" maxlength="24" placeholder="+91 98765 43210" required />
               </div>
               <div class="field">
-                <label for="email">Email <span>(optional)</span></label>
-                <input id="email" name="email" type="email" autocomplete="email" maxlength="254" />
-              </div>
-              <div class="field">
                 <label for="inquiry-type">I’m interested in</label>
                 <select id="inquiry-type" name="inquiryType" required>
                   <option value="general">Exploring the area</option>
@@ -628,8 +624,8 @@
               <p class="consent-note">Both choices are optional and separate. No sale updates or greetings unless you select them. Withdraw consent anytime on WhatsApp.</p>
             </div>
             <label class="honeypot" aria-hidden="true">Leave this field empty<input id="website" name="website" tabindex="-1" autocomplete="off" /></label>
-            <button class="button button--gold" id="submit-button" type="submit">Send my enquiry</button>
-            <p class="privacy-note">We use your details to respond to this enquiry. WhatsApp updates are sent only when you choose them.</p>
+            <button class="button button--gold" id="submit-button" type="submit">Open enquiry in WhatsApp</button>
+            <p class="privacy-note">Your details are not stored on this website. This opens a WhatsApp draft; tap Send there to share your enquiry and selected preferences.</p>
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
             <div class="success-actions" id="success-actions" hidden>
               <a class="button button--small" id="continue-whatsapp" href="https://wa.me/919701740375" target="_blank" rel="noopener noreferrer">Continue in WhatsApp</a>
@@ -668,7 +664,6 @@
           <div class="footer-links">
             <a href="https://wa.me/919701740375?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Vanasthali%20Hills." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
             <a href="#location">Nearby places</a>
-            <a href="/owner.html">Owner sign-in</a>
           </div>
         </div>
         <p class="copyright">© <span id="current-year"></span> Vanasthali Hills. Project details and map listings may change. Illustrations are conceptual; confirm all property information independently.</p>
@@ -685,8 +680,7 @@
       const businessNumber = '919701740375';
       const siteDataUrl = '/site-data.json';
       const placesDataUrl = '/nearby-places.json';
-      const supabaseUrl = import.meta.env['VITE_SUPABASE_URL'];
-      const supabaseKey = import.meta.env['VITE_SUPABASE_PUBLISHABLE_KEY'];
+      import { buildEnquiryWhatsAppLink } from '/enquiry-whatsapp.js';
       const mapsBrowserKey = import.meta.env['VITE_LOVABLE_CONNECTOR_GOOGLE_MAPS_BROWSER_KEY'];
       const mapsTrackingId = import.meta.env['VITE_LOVABLE_CONNECTOR_GOOGLE_MAPS_TRACKING_ID'];
       const categories = [
@@ -771,71 +765,23 @@
 
       const form = document.getElementById('lead-form');
       const formStatus = document.getElementById('form-status');
-      const submitButton = document.getElementById('submit-button');
       const successActions = document.getElementById('success-actions');
       const continueWhatsApp = document.getElementById('continue-whatsapp');
-      form.addEventListener('submit', async (event) => {
+      form.addEventListener('submit', (event) => {
         event.preventDefault();
         successActions.hidden = true;
         formStatus.textContent = '';
         formStatus.removeAttribute('data-state');
-
         if (!form.reportValidity()) return;
-        const fullName = document.getElementById('full-name').value.trim();
-        const phone = document.getElementById('phone-number').value.trim();
-        const email = document.getElementById('email').value.trim();
-        const digits = phone.replace(/\D/g, '');
-        if (!/^[+\d\s().-]+$/.test(phone) || digits.length < 8 || digits.length > 15) {
-          formStatus.dataset.state = 'error';
-          formStatus.textContent = 'Enter a phone number with 8 to 15 digits.';
-          document.getElementById('phone-number').focus();
-          return;
-        }
-        if (!fullName || fullName.length > 100 || (email && email.length > 254)) {
-          formStatus.dataset.state = 'error';
-          formStatus.textContent = 'Check your name and email, then try again.';
-          return;
-        }
-        if (!supabaseUrl || !supabaseKey) {
-          formStatus.dataset.state = 'error';
-          formStatus.textContent = 'The secure form is not configured yet. Please contact us on WhatsApp.';
-          return;
-        }
-
-        const plotSizeText = document.getElementById('plot-size').value;
-        const payload = {
-          fullName,
-          phone,
-          email,
-          inquiryType: document.getElementById('inquiry-type').value,
-          plotSizeSqYards: plotSizeText ? Number(plotSizeText) : null,
-          preferredVisitDate: document.getElementById('visit-date').value || null,
-          saleUpdatesOptIn: document.getElementById('sale-opt-in').checked,
-          festivalGreetingsOptIn: document.getElementById('festival-opt-in').checked,
-          website: document.getElementById('website').value,
-        };
-        submitButton.disabled = true;
-        submitButton.textContent = 'Saving your enquiry…';
         try {
-          const response = await fetch(`${supabaseUrl.replace(/\/$/, '')}/functions/v1/submit-lead`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json', apikey: supabaseKey },
-            body: JSON.stringify(payload),
-          });
-          const responseBody = await response.json().catch(() => ({}));
-          if (!response.ok || responseBody.ok !== true) throw new Error(responseBody.error || 'Unable to save inquiry');
-          formStatus.dataset.state = 'success';
-          formStatus.textContent = 'Your enquiry was saved securely. WhatsApp has not been sent.';
-          const intentText = payload.inquiryType === 'sell' ? 'I would like to discuss selling my plot' : payload.inquiryType === 'buy' ? 'I would like to ask about buying a plot' : 'I would like to ask about Vanasthali Hills';
-          continueWhatsApp.href = whatsappLink(`Hi, ${intentText} at Vanasthali Hills. My name is ${fullName}.`);
+          const link = buildEnquiryWhatsAppLink(Object.fromEntries(new FormData(form)), businessNumber);
+          continueWhatsApp.href = link;
           successActions.hidden = false;
-          form.reset();
-        } catch (_error) {
+          window.open(link, '_blank', 'noopener,noreferrer');
+          formStatus.textContent = 'Your WhatsApp draft is ready. Tap Send in WhatsApp to share your enquiry. If it did not open, use Continue in WhatsApp below.';
+        } catch (error) {
           formStatus.dataset.state = 'error';
-          formStatus.textContent = 'We could not save your enquiry. Please retry, or contact us directly on WhatsApp.';
-        } finally {
-          submitButton.disabled = false;
-          submitButton.textContent = 'Send my enquiry';
+          formStatus.textContent = error.message;
         }
       });
 
