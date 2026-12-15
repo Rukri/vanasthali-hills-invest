@@ -15,6 +15,13 @@
       "when": 1797259328891,
       "tag": "0001_add_owner_access_and_sale_update_consent",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797312269734,
+      "tag": "0002_restrict_enquiry_table_grants",
+      "breakpoints": true
     }
   ]
 }

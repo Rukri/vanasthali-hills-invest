@@ -57,11 +57,11 @@ Deno.serve(async (request) => {
         inquiry_type: parsed.data.inquiryType,
         plot_size_sq_yards: parsed.data.plotSizeSqYards ?? null,
         preferred_visit_date: parsed.data.preferredVisitDate || null,
-        monthly_updates_opt_in: parsed.data.monthlyUpdatesOptIn,
-        monthly_updates_consent_at: parsed.data.monthlyUpdatesOptIn ? timestamp : null,
+        sale_updates_opt_in: parsed.data.saleUpdatesOptIn,
+        sale_updates_consent_at: parsed.data.saleUpdatesOptIn ? timestamp : null,
         festival_greetings_opt_in: parsed.data.festivalGreetingsOptIn,
         festival_greetings_consent_at: parsed.data.festivalGreetingsOptIn ? timestamp : null,
-        consent_version: '2026-11-28-v1',
+        consent_version: '2026-12-14-manual-v2',
       })
       .select('id')
       .single();
@@ -73,6 +73,16 @@ Deno.serve(async (request) => {
         headers: jsonHeaders,
       });
     }
+
+    const notification = await notifyOwner(
+      {
+        subject: 'New Vanasthali Hills enquiry',
+        text: `Name: ${parsed.data.fullName}\nPhone: ${parsed.data.phone}\nInterest: ${parsed.data.inquiryType}\nSale updates: ${parsed.data.saleUpdatesOptIn ? 'Opted in' : 'Not opted in'}\nFestival greetings: ${parsed.data.festivalGreetingsOptIn ? 'Opted in' : 'Not opted in'}\n\nView enquiries in your website’s Owner sign-in page. Follow-up is manual only.`,
+        ...(parsed.data.email ? { replyTo: parsed.data.email } : {}),
+      },
+      { apiKey: Deno.env.get('LOVABLE_API_KEY'), idempotencyKey: `lead-${data.id}` },
+    );
+    console.log('owner notification', JSON.stringify(notification));
 
     return new Response(JSON.stringify({ ok: true, submissionId: data.id }), {
       status: 201,

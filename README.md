@@ -73,7 +73,9 @@ Set these public build-time variables in Vercel before deploying:
 - `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` for the existing Lovable Cloud enquiry function. Use the project's existing public connection values; never add a service-role key.
 - `VITE_LOVABLE_CONNECTOR_GOOGLE_MAPS_BROWSER_KEY` and `VITE_LOVABLE_CONNECTOR_GOOGLE_MAPS_TRACKING_ID` for the map. The browser key must authorize the Vercel and custom-domain hostnames. The Lovable-managed preview key is restricted to Lovable hostnames and is not portable to Vercel.
 
-Vercel's free Hobby plan is restricted to personal or non-commercial use. This commercial property website needs an appropriate hosting plan; see https://vercel.com/legal/terms. Cloud storage, Google Maps and automated WhatsApp messaging have separate service requirements and are not made free by static hosting. Automated WhatsApp sending is not connected.
+Vercel's free Hobby plan is restricted to personal or non-commercial use. This commercial property website needs an appropriate hosting plan; see https://vercel.com/legal/terms. Cloud storage and Google Maps have separate service requirements and are not made free by static hosting. WhatsApp follow-up is manual from the owner's personal account; no Business connection or automated sending is required.
+
+The separate static `owner.html` page uses email-link sign-in. Only the approved owner's server-assigned role can read enquiries. The owner must open the link in their email to verify sign-in; external hosting must permit that same-origin redirect. Sale opportunities and festival greetings have separate opt-ins. Enquiry alerts use Lovable's owner notification, which goes to the project owner's Lovable sign-in address rather than a configurable recipient.
 
 After deploying, check the map and send a test enquiry on the actual live domain. The Vercel deployment and live map are not verified by local browser checks.
 
