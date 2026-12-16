@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { buildEnquiryWhatsAppLink } from '../public/enquiry-whatsapp.js';
+import { buildEnquiryWhatsAppLink } from '../enquiry-whatsapp.js';
 const base = { fullName: 'Test Buyer & Seller', phone: '+91 98765 43210', inquiryType: 'buy' };
 const message = (input) => new URL(buildEnquiryWhatsAppLink(input, '919701740375')).searchParams.get('text');
 test('enquiries target the personal WhatsApp and include every entered detail', () => {
