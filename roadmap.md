@@ -11,3 +11,5 @@
 - [x] Check the focused green-and-gold refresh on desktop and mobile.
 - [x] Add explicit Vercel static-output settings and document service configuration and commercial-use restrictions.
 - [ ] Vercel deployment — needs hosting plan confirmation and domain-authorized Google Maps credentials; deployment not verified here.
+
+- [x] Add gallery, price timeline, plot-size cost picker, seller valuation link, map distance rings, mobile WhatsApp bar, reveal animations, Telugu toggle, social preview and local SEO (illustrations only; no downloaded third-party photos).
