@@ -49,6 +49,9 @@
         --forest: #173f35;
         --forest-light: #2a5b4b;
         --leaf: #7d9a64;
+        --whatsapp: #25d366;
+        --whatsapp-hover: #20bd5a;
+        --whatsapp-ink: #073b22;
         --gold: #c28a3c;
         --gold-soft: #f0dfc3;
         --line: #dce4dc;
@@ -436,6 +439,25 @@
         .floating-contact { bottom: 84px; right: 14px; }
         .floating-contact a { width: 44px; height: 44px; }
       }
+      /* Keep WhatsApp actions recognizable independently of the site palette. */
+      a[href^="https://wa.me/"], #submit-button {
+        background: var(--whatsapp);
+        color: var(--whatsapp-ink);
+        border-color: transparent;
+        font-weight: 700;
+        text-decoration: none;
+        transition: background-color 160ms ease, transform 160ms ease;
+      }
+      a.hero-chat, a.text-link[href^="https://wa.me/"], .footer-links a[href^="https://wa.me/"] {
+        padding: 12px 18px;
+        border-radius: var(--radius-small);
+      }
+      a[href^="https://wa.me/"]:hover, #submit-button:hover {
+        background: var(--whatsapp-hover);
+        color: var(--whatsapp-ink);
+      }
+      .floating-contact a[href^="https://wa.me/"] { background: var(--whatsapp); color: var(--white); border-color: var(--white); }
+      .floating-contact a[href^="https://wa.me/"]:hover { background: var(--whatsapp-hover); color: var(--white); }
     </style>
   </head>
   <body>
